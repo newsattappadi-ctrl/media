@@ -1,28 +1,28 @@
 {
  "queries": [
   {
-   "out": "n29_sewing",
-   "url": "https://commons.wikimedia.org/w/api.php?action=query&generator=search&gsrsearch=sewing+machines+garment+workshop+India+filetype%3Abitmap&gsrnamespace=6&gsrlimit=40&prop=imageinfo&iiprop=url%7Cextmetadata%7Csize%7Cmime&iiextmetadatafilter=LicenseShortName%7CArtist%7CImageDescription&iiurlwidth=1600&format=json"
+   "out": "n29b_sewing",
+   "url": "https://commons.wikimedia.org/w/api.php?action=query&generator=search&gsrsearch=sewing+machine+filetype%3Abitmap&gsrnamespace=6&gsrlimit=40&prop=imageinfo&iiprop=url%7Cextmetadata%7Csize%7Cmime&iiextmetadatafilter=LicenseShortName%7CArtist%7CImageDescription&iiurlwidth=1600&format=json"
   },
   {
-   "out": "n29_tailoring",
-   "url": "https://commons.wikimedia.org/w/api.php?action=query&generator=search&gsrsearch=tailoring+unit+women+Kerala+filetype%3Abitmap&gsrnamespace=6&gsrlimit=40&prop=imageinfo&iiprop=url%7Cextmetadata%7Csize%7Cmime&iiextmetadatafilter=LicenseShortName%7CArtist%7CImageDescription&iiurlwidth=1600&format=json"
+   "out": "n29b_sewing2",
+   "url": "https://commons.wikimedia.org/w/api.php?action=query&generator=search&gsrsearch=tailoring+shop+India+filetype%3Abitmap&gsrnamespace=6&gsrlimit=40&prop=imageinfo&iiprop=url%7Cextmetadata%7Csize%7Cmime&iiextmetadatafilter=LicenseShortName%7CArtist%7CImageDescription&iiurlwidth=1600&format=json"
   },
   {
-   "out": "n29_attappadi",
-   "url": "https://commons.wikimedia.org/w/api.php?action=query&generator=search&gsrsearch=Attappadi+filetype%3Abitmap&gsrnamespace=6&gsrlimit=40&prop=imageinfo&iiprop=url%7Cextmetadata%7Csize%7Cmime&iiextmetadatafilter=LicenseShortName%7CArtist%7CImageDescription&iiurlwidth=1600&format=json"
+   "out": "n29b_attapadi",
+   "url": "https://commons.wikimedia.org/w/api.php?action=query&generator=search&gsrsearch=Attapadi+filetype%3Abitmap&gsrnamespace=6&gsrlimit=40&prop=imageinfo&iiprop=url%7Cextmetadata%7Csize%7Cmime&iiextmetadatafilter=LicenseShortName%7CArtist%7CImageDescription&iiurlwidth=1600&format=json"
   },
   {
-   "out": "n29_attappady",
-   "url": "https://commons.wikimedia.org/w/api.php?action=query&generator=search&gsrsearch=Attappady+tribal+filetype%3Abitmap&gsrnamespace=6&gsrlimit=40&prop=imageinfo&iiprop=url%7Cextmetadata%7Csize%7Cmime&iiextmetadatafilter=LicenseShortName%7CArtist%7CImageDescription&iiurlwidth=1600&format=json"
+   "out": "n29b_malleswaram",
+   "url": "https://commons.wikimedia.org/w/api.php?action=query&generator=search&gsrsearch=Malleswaram+peak+filetype%3Abitmap&gsrnamespace=6&gsrlimit=40&prop=imageinfo&iiprop=url%7Cextmetadata%7Csize%7Cmime&iiextmetadatafilter=LicenseShortName%7CArtist%7CImageDescription&iiurlwidth=1600&format=json"
   },
   {
-   "out": "n29_irula",
-   "url": "https://commons.wikimedia.org/w/api.php?action=query&generator=search&gsrsearch=Irula+house+village+filetype%3Abitmap&gsrnamespace=6&gsrlimit=40&prop=imageinfo&iiprop=url%7Cextmetadata%7Csize%7Cmime&iiextmetadatafilter=LicenseShortName%7CArtist%7CImageDescription&iiurlwidth=1600&format=json"
+   "out": "n29b_tribaldance",
+   "url": "https://commons.wikimedia.org/w/api.php?action=query&generator=search&gsrsearch=Kerala+tribal+dance+filetype%3Abitmap&gsrnamespace=6&gsrlimit=40&prop=imageinfo&iiprop=url%7Cextmetadata%7Csize%7Cmime&iiextmetadatafilter=LicenseShortName%7CArtist%7CImageDescription&iiurlwidth=1600&format=json"
   },
   {
-   "out": "n29_ragi",
-   "url": "https://commons.wikimedia.org/w/api.php?action=query&generator=search&gsrsearch=ragi+mudde+finger+millet+food+filetype%3Abitmap&gsrnamespace=6&gsrlimit=40&prop=imageinfo&iiprop=url%7Cextmetadata%7Csize%7Cmime&iiextmetadatafilter=LicenseShortName%7CArtist%7CImageDescription&iiurlwidth=1600&format=json"
+   "out": "n29b_hamlet",
+   "url": "https://commons.wikimedia.org/w/api.php?action=query&generator=search&gsrsearch=tribal+hamlet+Kerala+hut+filetype%3Abitmap&gsrnamespace=6&gsrlimit=40&prop=imageinfo&iiprop=url%7Cextmetadata%7Csize%7Cmime&iiextmetadatafilter=LicenseShortName%7CArtist%7CImageDescription&iiurlwidth=1600&format=json"
   }
  ],
  "downloads": []
