@@ -1,6 +1,6 @@
-query ok n29_sewing
-query ok n29_tailoring
-query ok n29_attappadi
-query ok n29_attappady
-query ok n29_irula
-query ok n29_ragi
+query ok n29b_sewing
+query ok n29b_sewing2
+query ok n29b_attapadi
+query ok n29b_malleswaram
+query ok n29b_tribaldance
+query ok n29b_hamlet
