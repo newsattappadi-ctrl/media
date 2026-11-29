@@ -1,5 +1,6 @@
-download ok pink_grasshopper_nl.jpg 1600x1067
-download ok pink_grasshopper_de.jpg 1600x1200
-download ok cardamom_100.jpg 1600x1067
-download ok cardamom_green_pods.jpg 1600x1600
-download ok pepper_poles.jpg 1600x1067
+query ok n29_sewing
+query ok n29_tailoring
+query ok n29_attappadi
+query ok n29_attappady
+query ok n29_irula
+query ok n29_ragi
