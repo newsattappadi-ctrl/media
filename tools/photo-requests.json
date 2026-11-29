@@ -1,25 +1,29 @@
 {
- "queries": [],
- "downloads": [
+ "queries": [
   {
-   "file": "pink_grasshopper_nl.jpg",
-   "url": "https://upload.wikimedia.org/wikipedia/commons/d/d8/Pink_Grasshopper_Erythrism_in_Netherlands_2025.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+   "out": "n29_sewing",
+   "url": "https://commons.wikimedia.org/w/api.php?action=query&generator=search&gsrsearch=sewing+machines+garment+workshop+India+filetype%3Abitmap&gsrnamespace=6&gsrlimit=40&prop=imageinfo&iiprop=url%7Cextmetadata%7Csize%7Cmime&iiextmetadatafilter=LicenseShortName%7CArtist%7CImageDescription&iiurlwidth=1600&format=json"
   },
   {
-   "file": "pink_grasshopper_de.jpg",
-   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/62/Pseudochorthippus_parallelus_female_pink_morph_Landau_Suedpfalz.jpg/1920px-Pseudochorthippus_parallelus_female_pink_morph_Landau_Suedpfalz.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+   "out": "n29_tailoring",
+   "url": "https://commons.wikimedia.org/w/api.php?action=query&generator=search&gsrsearch=tailoring+unit+women+Kerala+filetype%3Abitmap&gsrnamespace=6&gsrlimit=40&prop=imageinfo&iiprop=url%7Cextmetadata%7Csize%7Cmime&iiextmetadatafilter=LicenseShortName%7CArtist%7CImageDescription&iiurlwidth=1600&format=json"
   },
   {
-   "file": "cardamom_100.jpg",
-   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/61/100_Cardamom_pods.jpg/1920px-100_Cardamom_pods.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+   "out": "n29_attappadi",
+   "url": "https://commons.wikimedia.org/w/api.php?action=query&generator=search&gsrsearch=Attappadi+filetype%3Abitmap&gsrnamespace=6&gsrlimit=40&prop=imageinfo&iiprop=url%7Cextmetadata%7Csize%7Cmime&iiextmetadatafilter=LicenseShortName%7CArtist%7CImageDescription&iiurlwidth=1600&format=json"
   },
   {
-   "file": "cardamom_green_pods.jpg",
-   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/82/Green_Cardamom_Pods.jpg/1920px-Green_Cardamom_Pods.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+   "out": "n29_attappady",
+   "url": "https://commons.wikimedia.org/w/api.php?action=query&generator=search&gsrsearch=Attappady+tribal+filetype%3Abitmap&gsrnamespace=6&gsrlimit=40&prop=imageinfo&iiprop=url%7Cextmetadata%7Csize%7Cmime&iiextmetadatafilter=LicenseShortName%7CArtist%7CImageDescription&iiurlwidth=1600&format=json"
   },
   {
-   "file": "pepper_poles.jpg",
-   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7f/Sarawak_pepper_plant_climbing_poles.jpg/1920px-Sarawak_pepper_plant_climbing_poles.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+   "out": "n29_irula",
+   "url": "https://commons.wikimedia.org/w/api.php?action=query&generator=search&gsrsearch=Irula+house+village+filetype%3Abitmap&gsrnamespace=6&gsrlimit=40&prop=imageinfo&iiprop=url%7Cextmetadata%7Csize%7Cmime&iiextmetadatafilter=LicenseShortName%7CArtist%7CImageDescription&iiurlwidth=1600&format=json"
+  },
+  {
+   "out": "n29_ragi",
+   "url": "https://commons.wikimedia.org/w/api.php?action=query&generator=search&gsrsearch=ragi+mudde+finger+millet+food+filetype%3Abitmap&gsrnamespace=6&gsrlimit=40&prop=imageinfo&iiprop=url%7Cextmetadata%7Csize%7Cmime&iiextmetadatafilter=LicenseShortName%7CArtist%7CImageDescription&iiurlwidth=1600&format=json"
   }
- ]
+ ],
+ "downloads": []
 }
