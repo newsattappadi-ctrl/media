@@ -2,42 +2,25 @@
  "queries": [],
  "downloads": [
   {
-   "file": "e3i_burial.jpg",
-   "url": "https://pikaso.cdnpk.net/private/production/6240937760/render.png?token=exp=1796515200~hmac=7265415ffa00de6b690d84fa59a63892745bc3c8a749e046d02b8a63109af96b"
+   "file": "e3_vedda_group.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/86/Groepsportret_van_Veddah_mannen_in_de_bossen_van_Ceylon_Veddahs_%28titel_op_object%29%2C_RP-F-F80068.jpg/1920px-Groepsportret_van_Veddah_mannen_in_de_bossen_van_Ceylon_Veddahs_%28titel_op_object%29%2C_RP-F-F80068.jpg"
+  },
+  {
+   "file": "e3_vedda_nypl.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f3/Veddahs_%28wild_men%29%2C_Ceylon_%28NYPL_Hades-2359871-4044636%29.jpg/1920px-Veddahs_%28wild_men%29%2C_Ceylon_%28NYPL_Hades-2359871-4044636%29.jpg"
+  },
+  {
+   "file": "e3_vedda_two.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/e/e5/Zwei_m%C3%A4nnliche_Veddas_%28Ureinwohner_von_Ceylon%29.jpg"
+  },
+  {
+   "file": "e3_adams_aster.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/d/d0/Adam%27s_Bridge%2C_India-Sri_Lanka_%28ASTER%29.jpg"
+  },
+  {
+   "file": "e3_irula_rijks.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/88/Portret_van_twee_onbekende_Irula_mannen_afkomstig_uit_de_heuvels_van_Nilgiris_Irula_men._Neelgerry_hills_%28titel_op_object%29%2C_RP-F-2001-7-1122H-32.jpg/1920px-Portret_van_twee_onbekende_Irula_mannen_afkomstig_uit_de_heuvels_van_Nilgiris_Irula_men._Neelgerry_hills_%28titel_op_object%29%2C_RP-F-2001-7-1122H-32.jpg"
   }
  ],
- "files": [
-  {
-   "file": "e3v_b0.wav",
-   "url": "https://pikaso.cdnpk.net/private/production/6240924431/audio.wav?token=exp=1796515200~hmac=c5650ede8afda4b751f53c89bc85616847dd198f8e4781fdb21fcb9fc321ce22"
-  },
-  {
-   "file": "e3v_b1.wav",
-   "url": "https://pikaso.cdnpk.net/private/production/6240924576/audio.wav?token=exp=1796515200~hmac=712f6c4f4aeef053a16711a5deacd8029fb96a2745859d7ee4dfc8658e9f2573"
-  },
-  {
-   "file": "e3v_b2.wav",
-   "url": "https://pikaso.cdnpk.net/private/production/6240926334/audio.wav?token=exp=1796515200~hmac=7c279ac2ab88858e83ebf529afaf972b377e3a2fe39433eb338f4a1dee5b2418"
-  },
-  {
-   "file": "e3v_b3.wav",
-   "url": "https://pikaso.cdnpk.net/private/production/6240926470/audio.wav?token=exp=1796515200~hmac=fb69fa58fff8b557b69546798b35f90672ba162ba8fd806930f27fe37f5e2b73"
-  },
-  {
-   "file": "e3v_b4.wav",
-   "url": "https://pikaso.cdnpk.net/private/production/6240927466/audio.wav?token=exp=1796515200~hmac=857158a6ec81c68e6b4b528c1a190398bcc6d57c11d4fe895f06e80ce5d87ae4"
-  },
-  {
-   "file": "e3v_b5.wav",
-   "url": "https://pikaso.cdnpk.net/private/production/6240928574/audio.wav?token=exp=1796515200~hmac=ee23b513fa8d90dd53e800313baae86fb9593af6f1ad4353e1ab516c9683f220"
-  },
-  {
-   "file": "e3v_b6.wav",
-   "url": "https://pikaso.cdnpk.net/private/production/6240928077/audio.wav?token=exp=1796515200~hmac=9141f2832c5199a2953940b61d2c1a3933acd5622fed26370ed6043e809d0309"
-  },
-  {
-   "file": "e3v_b7.wav",
-   "url": "https://pikaso.cdnpk.net/private/production/6240929449/audio.wav?token=exp=1796515200~hmac=0c775a5ae1668aa92bafc2604ccfd32c767345472984773a571832324e6897a1"
-  }
- ]
+ "files": []
 }
