@@ -1,9 +1,1 @@
-download ok e3_mallieswara.jpg 1600x1200
-file ok e3c_rainforest.mp4
-file ok e3c_cave.mp4
-file ok e3c_hunter.mp4
-file ok e3c_necklace.mp4
-file ok e3c_lab.mp4
-file ok e3c_ruins.mp4
-file ok e3c_bridge.mp4
-file ok e3c_shores.mp4
+download ok e3i_irula_elder.jpg 905x1600
