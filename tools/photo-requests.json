@@ -1,26 +1,26 @@
 {
- "queries": [
+ "queries": [],
+ "downloads": [
   {
-   "out": "e3_vedda",
-   "url": "https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrnamespace=6&gsrlimit=40&gsrsearch=Vedda&prop=imageinfo&iiprop=url|extmetadata|size&iiurlwidth=1600"
+   "name": "e3_vedda_group",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/86/Groepsportret_van_Veddah_mannen_in_de_bossen_van_Ceylon_Veddahs_%28titel_op_object%29%2C_RP-F-F80068.jpg/1920px-Groepsportret_van_Veddah_mannen_in_de_bossen_van_Ceylon_Veddahs_%28titel_op_object%29%2C_RP-F-F80068.jpg"
   },
   {
-   "out": "e3_vedda2",
-   "url": "https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrnamespace=6&gsrlimit=40&gsrsearch=Veddas%20Seligmann&prop=imageinfo&iiprop=url|extmetadata|size&iiurlwidth=1600"
+   "name": "e3_vedda_nypl",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f3/Veddahs_%28wild_men%29%2C_Ceylon_%28NYPL_Hades-2359871-4044636%29.jpg/1920px-Veddahs_%28wild_men%29%2C_Ceylon_%28NYPL_Hades-2359871-4044636%29.jpg"
   },
   {
-   "out": "e3_fahien",
-   "url": "https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrnamespace=6&gsrlimit=40&gsrsearch=Fa%20Hien%20cave&prop=imageinfo&iiprop=url|extmetadata|size&iiurlwidth=1600"
+   "name": "e3_vedda_two",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/e/e5/Zwei_m%C3%A4nnliche_Veddas_%28Ureinwohner_von_Ceylon%29.jpg"
   },
   {
-   "out": "e3_ramsetu",
-   "url": "https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrnamespace=6&gsrlimit=40&gsrsearch=Adam%27s%20Bridge&prop=imageinfo&iiprop=url|extmetadata|size&iiurlwidth=1600"
+   "name": "e3_adams_aster",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/d/d0/Adam%27s_Bridge%2C_India-Sri_Lanka_%28ASTER%29.jpg"
   },
   {
-   "out": "e3_irula_old",
-   "url": "https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrnamespace=6&gsrlimit=40&gsrsearch=Irula%20Nilgiri&prop=imageinfo&iiprop=url|extmetadata|size&iiurlwidth=1600"
+   "name": "e3_irula_rijks",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/88/Portret_van_twee_onbekende_Irula_mannen_afkomstig_uit_de_heuvels_van_Nilgiris_Irula_men._Neelgerry_hills_%28titel_op_object%29%2C_RP-F-2001-7-1122H-32.jpg/1920px-Portret_van_twee_onbekende_Irula_mannen_afkomstig_uit_de_heuvels_van_Nilgiris_Irula_men._Neelgerry_hills_%28titel_op_object%29%2C_RP-F-2001-7-1122H-32.jpg"
   }
  ],
- "downloads": [],
  "files": []
 }
