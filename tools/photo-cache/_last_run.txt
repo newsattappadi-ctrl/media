@@ -1,5 +1,9 @@
-query ok e3_vedda
-query ok e3_vedda2
-query ok e3_fahien
-query ok e3_ramsetu
-query ok e3_irula_old
+download ok e3i_burial.jpg 905x1600
+file ok e3v_b0.wav
+file ok e3v_b1.wav
+file ok e3v_b2.wav
+file ok e3v_b3.wav
+file ok e3v_b4.wav
+file ok e3v_b5.wav
+file ok e3v_b6.wav
+file ok e3v_b7.wav
