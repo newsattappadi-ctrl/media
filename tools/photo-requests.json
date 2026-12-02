@@ -2,54 +2,53 @@
  "queries": [],
  "downloads": [
   {
-   "file": "e2i_drop.jpg",
-   "url": "https://pikaso.cdnpk.net/private/production/6238720238/render.png?token=exp=1796515200~hmac=a1e4f7f70bf651a8a7959462811ba16925739f4c65e37ddd8bed9a23cee57958"
+   "file": "e2_irula_chingleput.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/8/8d/Irula%2C_Chingleput.jpg"
   },
   {
-   "file": "e2i_shore.jpg",
-   "url": "https://pikaso.cdnpk.net/private/production/6238720952/render.png?token=exp=1796515200~hmac=b419788b63fcda3fab6412b8428fb58229f396d65c6291724aa6815576cc6b24"
+   "file": "e2_irula_chingleput_b.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/9/95/Irula%2C_Chingleput_b.jpg"
   },
   {
-   "file": "e2i_shell.jpg",
-   "url": "https://pikaso.cdnpk.net/private/production/6238721214/render.png?token=exp=1796515200~hmac=bcaa7e4ac58009e2357bb17a85cbd88041f80843f8c0416f059be7e75e7483a5"
+   "file": "e2_admixture.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/3/36/ADMIXUTRE_plot_of_South_Asian_populations.png"
   },
   {
-   "file": "e2i_arrive.jpg",
-   "url": "https://pikaso.cdnpk.net/private/production/6238723385/render.png?token=exp=1796515200~hmac=adaa9ff313e20d8d78f5c99dab086a13cf55177cb8bbe40df1f31cb2ac9b32aa"
+   "file": "e2_thurston_book.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/e/e3/Castes_and_tribes_of_southern_India._Assisted_by_K._Rangachari_%281909%29_%2814596909057%29.jpg"
+  },
+  {
+   "file": "e2_genome_tree.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/3/36/Population_genome_tree_%28SAsia_or_AASI%29.png"
+  },
+  {
+   "file": "e2_paniyan.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/1/15/A_Paniyan_%28Paniya-Paniyar%29_man%2C_from_Edgar_Thurston%27s_Castes_and_Tribes_of_Southern_India%2C_Vol._6_of_7_%281909%29.jpg"
+  },
+  {
+   "file": "e2_paniyan2.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/6/6c/CTSI-pan1.jpg"
+  },
+  {
+   "file": "e2_old_tribal_lady.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/f/fe/OLD_TRIBAL_LADY.jpg"
+  },
+  {
+   "file": "e2_tribes_kerala.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f2/Tribes_of_Kerala_.jpg/1920px-Tribes_of_Kerala_.jpg"
+  },
+  {
+   "file": "e2_onge_mother.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/9/93/A_young_Onge_mother_with_her_baby.jpg"
+  },
+  {
+   "file": "e2_andaman_map.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/a/a9/Languages_and_dialects_of_the_Andaman_Islands_at_British_contact.png"
+  },
+  {
+   "file": "e2_crowd.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/Crowd_at_sivarathri.jpg/1920px-Crowd_at_sivarathri.jpg"
   }
  ],
- "files": [
-  {
-   "file": "e2b0.wav",
-   "url": "https://pikaso.cdnpk.net/private/production/6238733926/audio.wav?token=exp=1796515200~hmac=da3b187c8c75720a2faba9a465f96eaa6b126d854c67f878149916d447b4719d"
-  },
-  {
-   "file": "e2b1.wav",
-   "url": "https://pikaso.cdnpk.net/private/production/6238733967/audio.wav?token=exp=1796515200~hmac=f549d51e17d352f368708cd15cdf5ed5465e5a0dc4d8be41425a4ee421db50ed"
-  },
-  {
-   "file": "e2b2.wav",
-   "url": "https://pikaso.cdnpk.net/private/production/6238736121/audio.wav?token=exp=1796515200~hmac=7065f0af880d3acc685cc16db484695c5f495cac64b5b0b828094fae98e5cc04"
-  },
-  {
-   "file": "e2b3.wav",
-   "url": "https://pikaso.cdnpk.net/private/production/6238736424/audio.wav?token=exp=1796515200~hmac=3d22e8eee8daecb4c4c8bfcc2324bddc3984e45add6e4328679ef1a92e380f85"
-  },
-  {
-   "file": "e2b4.wav",
-   "url": "https://pikaso.cdnpk.net/private/production/6238736772/audio.wav?token=exp=1796515200~hmac=66c5ebe1e2c722ca65e54d480e1f1ef090a07b9797bcc302d37524ab5a410d95"
-  },
-  {
-   "file": "e2b5.wav",
-   "url": "https://pikaso.cdnpk.net/private/production/6238737037/audio.wav?token=exp=1796515200~hmac=a99d2d1b485af13b264be5f26c8c84e4322f675a292827a11fee5d817a2005ad"
-  },
-  {
-   "file": "e2b6.wav",
-   "url": "https://pikaso.cdnpk.net/private/production/6238737484/audio.wav?token=exp=1796515200~hmac=5fb1e35dc60386cf11f42a2b31aca476d74b841f24c9f027977ffbc330c3963a"
-  },
-  {
-   "file": "e2b7.wav",
-   "url": "https://pikaso.cdnpk.net/private/production/6238738166/audio.wav?token=exp=1796515200~hmac=804327185395af81195cd1a6d9075e13c8e7b47899629290362be3471056ec39"
-  }
- ]
+ "files": []
 }
