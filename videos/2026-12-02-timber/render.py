@@ -104,8 +104,11 @@ STORIES = {
    opener=('മരംമുറി', ['എവിഐപി ഡാം സൈറ്റിൽ', 'വൻ മരംമുറി']),
    segs=[
      dict(vo='d0.wav', lead=0.6, open=True, vis=[('t1.jpg', 0)]),
-     dict(vo='d1.wav', cap='ഡാം സൈറ്റിലെ മുഴുവൻ മരങ്ങളും മുറിച്ചുകടത്തുന്നു', vis=[('t2.jpg', 0), ('t3.jpg', 0)]),
-     dict(vo='d2.wav', cap='പരാതികൾ ഉയർന്നിട്ടും നടപടിയില്ല', vis=[('t4.jpg', 0)]),
+     dict(vo='d1.wav', cap='ഡാം സൈറ്റിലെ മുഴുവൻ മരങ്ങളും മുറിച്ചുകടത്തുന്നു', vis=[('t2.jpg', 0)]),
+     dict(vo='e2.wav', cap='പിന്നിൽ അങ്കമാലി തോമസ് എന്ന് ആരോപണം; ഊരുഭൂമിക്ക് വ്യാജ പട്ടയം', vis=[('t3.jpg', 0), ('t1.jpg', 0, (0.45, 0.2, 0.5, 0.45))]),
+     dict(vo='e3.wav', cap='ലക്ഷങ്ങൾ വിലമതിക്കുന്ന മരങ്ങൾ കടത്തുന്നു', vis=[('t2.jpg', 0, (0.3, 0.5, 0.65, 0.45)), ('t4.jpg', 0)]),
+     dict(vo='e4.wav', cap='പിന്നിൽ രാഷ്ട്രീയ, ഉദ്യോഗസ്ഥ സ്വാധീനമെന്ന് ആരോപണം', vis=[('t3.jpg', 0, (0.1, 0.25, 0.55, 0.45)), ('t4.jpg', 0, (0.45, 0.3, 0.5, 0.42))]),
+     dict(vo='e5.wav', cap='ഉദ്യോഗസ്ഥരും പോലീസും കണ്ണടയ്ക്കുന്നു എന്ന് നാട്ടുകാർ', vis=[('t1.jpg', 0, (0.05, 0.18, 0.6, 0.5)), ('t2.jpg', 0, (0.0, 0.2, 0.55, 0.45))]),
    ]),
 }
 
@@ -129,10 +132,16 @@ def vchain2(inp, src, ss, d, label, full, zoom=1.0):
         # still photo: blurred fill + fitted photo with slow push-in
         nfr = int(d*FPS)+2
         iw, ih = Image.open(src).size
+        pre = ''
+        if isinstance(zoom, tuple):
+            fx, fy, fw, fh = zoom
+            cx, cy, cwid, chei = int(iw*fx), int(ih*fy), int(iw*fw)//2*2, int(ih*fh)//2*2
+            pre = f"crop={cwid}:{chei}:{cx}:{cy},"
+            iw, ih = cwid, chei
         ph = 1100; pw = int(iw*ph/ih)//2*2
         cw = min(pw, W)
         return (f"[{inp}:v]split[{label}s1][{label}s2];[{label}s1]scale={W}:{H}:force_original_aspect_ratio=increase,crop={W}:{H},boxblur=30:2,eq=brightness=-0.2,setsar=1,fps={FPS},trim=duration={d},setpts=PTS-STARTPTS[{label}bg];"
-                f"[{label}s2]scale={pw}:{ph},setsar=1,zoompan=z='1+0.0012*on':x='iw/2-(iw/zoom/2)':y='ih/2-(ih/zoom/2)':d={nfr}:s={pw}x{ph}:fps={FPS},crop={cw}:{ph},trim=duration={d},setpts=PTS-STARTPTS[{label}fg];"
+                f"[{label}s2]{pre}scale={pw}:{ph},setsar=1,zoompan=z='1+0.0012*on':x='iw/2-(iw/zoom/2)':y='ih/2-(ih/zoom/2)':d={nfr}:s={pw}x{ph}:fps={FPS},crop={cw}:{ph},trim=duration={d},setpts=PTS-STARTPTS[{label}fg];"
                 f"[{label}bg][{label}fg]overlay=(W-w)/2:300[{label}]")
     if full:
         zw = int(W*zoom)//2*2; zh = int(H*zoom)//2*2
