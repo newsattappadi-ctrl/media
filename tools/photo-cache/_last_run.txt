@@ -1,5 +1,9 @@
-download ok e3_vedda_group.jpg 1600x1283
-download ok e3_vedda_nypl.jpg 1600x1040
-download ok e3_vedda_two.jpg 1162x1600
-download ok e3_adams_aster.jpg 1600x1027
-download ok e3_irula_rijks.jpg 1070x1600
+download ok e3_mallieswara.jpg 1600x1200
+file ok e3c_rainforest.mp4
+file ok e3c_cave.mp4
+file ok e3c_hunter.mp4
+file ok e3c_necklace.mp4
+file ok e3c_lab.mp4
+file ok e3c_ruins.mp4
+file ok e3c_bridge.mp4
+file ok e3c_shores.mp4
