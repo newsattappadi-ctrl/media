@@ -1,27 +1,5 @@
-download ok e2_irula_chingleput.jpg 501x720
-download ok e2_irula_chingleput_b.jpg 535x720
-download ok e2_admixture.jpg 1420x1329
-download ok e2_thurston_book.jpg 1218x1600
-download ok e2_genome_tree.jpg 520x1036
-download ok e2_paniyan.jpg 498x681
-download ok e2_paniyan2.jpg 705x510
-download ok e2_old_tribal_lady.jpg 1080x1600
-download ok e2_tribes_kerala.jpg 1600x900
-download ok e2_onge_mother.jpg 288x393
-download ok e2_andaman_map.jpg 700x1014
-download ok e2_crowd.jpg 800x1600
-file ok e2v_b1.wav
-file ok e2v_b2.wav
-file ok e2v_b3.wav
-file ok e2v_b4.wav
-file ok e2v_b5.wav
-file ok e2v_b6.wav
-file ok e2v_b7.wav
-file ok e2c_farmers.mp4
-file ok e2c_steppe.mp4
-file ok e2c_andaman.mp4
-file ok e2c_cave.mp4
-file ok e2c_drop.mp4
-file ok e2c_shore.mp4
-file ok e2c_shell.mp4
-file ok e2c_arrive.mp4
+query ok e3_vedda
+query ok e3_vedda2
+query ok e3_fahien
+query ok e3_ramsetu
+query ok e3_irula_old
