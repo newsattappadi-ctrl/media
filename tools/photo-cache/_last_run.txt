@@ -1,9 +1,5 @@
-download ok e3i_burial.jpg 905x1600
-file ok e3v_b0.wav
-file ok e3v_b1.wav
-file ok e3v_b2.wav
-file ok e3v_b3.wav
-file ok e3v_b4.wav
-file ok e3v_b5.wav
-file ok e3v_b6.wav
-file ok e3v_b7.wav
+download ok e3_vedda_group.jpg 1600x1283
+download ok e3_vedda_nypl.jpg 1600x1040
+download ok e3_vedda_two.jpg 1162x1600
+download ok e3_adams_aster.jpg 1600x1027
+download ok e3_irula_rijks.jpg 1070x1600
