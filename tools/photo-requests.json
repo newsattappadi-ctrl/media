@@ -1,26 +1,38 @@
 {
  "queries": [],
- "downloads": [
+ "downloads": [],
+ "files": [
   {
-   "file": "e3_vedda_group.jpg",
-   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/86/Groepsportret_van_Veddah_mannen_in_de_bossen_van_Ceylon_Veddahs_%28titel_op_object%29%2C_RP-F-F80068.jpg/1920px-Groepsportret_van_Veddah_mannen_in_de_bossen_van_Ceylon_Veddahs_%28titel_op_object%29%2C_RP-F-F80068.jpg"
+   "file": "e3c_rainforest.mp4",
+   "url": "https://pikaso.cdnpk.net/private/production/6240988297/b3aeb069-9423-49a1-95c3-d772e854d916-0.mp4?token=exp=1796515200~hmac=5106352be50cf15d9a39ca009828aeeff95563a606298825246b3a1e41c936d2"
   },
   {
-   "file": "e3_vedda_nypl.jpg",
-   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f3/Veddahs_%28wild_men%29%2C_Ceylon_%28NYPL_Hades-2359871-4044636%29.jpg/1920px-Veddahs_%28wild_men%29%2C_Ceylon_%28NYPL_Hades-2359871-4044636%29.jpg"
+   "file": "e3c_cave.mp4",
+   "url": "https://pikaso.cdnpk.net/private/production/6240983724/5e99304a-8336-462e-b081-5f9cc7526fed-0.mp4?token=exp=1796515200~hmac=fa1268ca5c48401df1b1b1b74d4a7395f6f62b22df41bb510d9a20ba351b1209"
   },
   {
-   "file": "e3_vedda_two.jpg",
-   "url": "https://upload.wikimedia.org/wikipedia/commons/e/e5/Zwei_m%C3%A4nnliche_Veddas_%28Ureinwohner_von_Ceylon%29.jpg"
+   "file": "e3c_hunter.mp4",
+   "url": "https://pikaso.cdnpk.net/private/production/6240986165/d0db40f4-9576-447e-9fe8-0ecfabbd4944-0.mp4?token=exp=1796515200~hmac=4b1e8528dde259b7cee08fecf362503d2330afb6c1861bf24cd15bfebcd2930a"
   },
   {
-   "file": "e3_adams_aster.jpg",
-   "url": "https://upload.wikimedia.org/wikipedia/commons/d/d0/Adam%27s_Bridge%2C_India-Sri_Lanka_%28ASTER%29.jpg"
+   "file": "e3c_necklace.mp4",
+   "url": "https://pikaso.cdnpk.net/private/production/6240984640/2c4acb42-ee4b-4647-bf1d-1867e233dc19-0.mp4?token=exp=1796515200~hmac=9432365bf9d61401ae0a75a6e13d2de5f769a6f8661d2aaeda4eb6bbb471d21f"
   },
   {
-   "file": "e3_irula_rijks.jpg",
-   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/88/Portret_van_twee_onbekende_Irula_mannen_afkomstig_uit_de_heuvels_van_Nilgiris_Irula_men._Neelgerry_hills_%28titel_op_object%29%2C_RP-F-2001-7-1122H-32.jpg/1920px-Portret_van_twee_onbekende_Irula_mannen_afkomstig_uit_de_heuvels_van_Nilgiris_Irula_men._Neelgerry_hills_%28titel_op_object%29%2C_RP-F-2001-7-1122H-32.jpg"
+   "file": "e3c_lab.mp4",
+   "url": "https://pikaso.cdnpk.net/private/production/6240986495/5260c45c-314f-4146-911a-f13c450ad5ef-0.mp4?token=exp=1796515200~hmac=a4f429f472f29aa34a026a3c4b0ae31d4504c7c61ededacdc966951015268109"
+  },
+  {
+   "file": "e3c_ruins.mp4",
+   "url": "https://pikaso.cdnpk.net/private/production/6240987395/abc52b75-7c19-4bab-a026-d4e7296d8972-0.mp4?token=exp=1796515200~hmac=af951cc5d34f071253db1bf41eb112cb40612fe0d3986f63bba72970b48866e7"
+  },
+  {
+   "file": "e3c_bridge.mp4",
+   "url": "https://pikaso.cdnpk.net/private/production/6240990975/4a93d06a-1de0-4045-88ac-d13787279133-0.mp4?token=exp=1796515200~hmac=9ba2d90d5db6a94d67840b4b08b6a92672ce748a064afe80058ef3d6e597abac"
+  },
+  {
+   "file": "e3c_shores.mp4",
+   "url": "https://pikaso.cdnpk.net/private/production/6240988905/bf26c93b-a749-4e0f-8f4f-693bb6c1e838-0.mp4?token=exp=1796515200~hmac=b465779fc510d6a550e8d7cea7d7678c242617b7eeb525e0294be46e5714e4c5"
   }
- ],
- "files": []
+ ]
 }
