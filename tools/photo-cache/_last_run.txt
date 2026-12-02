@@ -1,9 +1,12 @@
-query ok e2_irula
-query ok e2_irula2
-query ok e2_paniya
-query ok e2_paniyan
-query ok e2_onge
-query ok e2_andaman
-query ok e2_attappadi_people
-query ok e2_kerala_crowd
-query ok e2_andaman_island
+download ok e2i_drop.jpg 905x1600
+download ok e2i_shore.jpg 905x1600
+download ok e2i_shell.jpg 905x1600
+download ok e2i_arrive.jpg 905x1600
+file ok e2b0.wav
+file ok e2b1.wav
+file ok e2b2.wav
+file ok e2b3.wav
+file ok e2b4.wav
+file ok e2b5.wav
+file ok e2b6.wav
+file ok e2b7.wav
