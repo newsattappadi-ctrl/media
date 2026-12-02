@@ -1,1 +1,9 @@
-download ok infant_feet_india.jpg 1200x1600
+query ok e2_irula
+query ok e2_irula2
+query ok e2_paniya
+query ok e2_paniyan
+query ok e2_onge
+query ok e2_andaman
+query ok e2_attappadi_people
+query ok e2_kerala_crowd
+query ok e2_andaman_island
