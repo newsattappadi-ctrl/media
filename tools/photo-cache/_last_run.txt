@@ -1,12 +1,1 @@
-download ok e2i_drop.jpg 905x1600
-download ok e2i_shore.jpg 905x1600
-download ok e2i_shell.jpg 905x1600
-download ok e2i_arrive.jpg 905x1600
-file ok e2b0.wav
-file ok e2b1.wav
-file ok e2b2.wav
-file ok e2b3.wav
-file ok e2b4.wav
-file ok e2b5.wav
-file ok e2b6.wav
-file ok e2b7.wav
+file ok e2_anchor_b0.wav
