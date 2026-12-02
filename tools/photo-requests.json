@@ -1,9 +1,42 @@
 {
- "queries": [],
- "downloads": [
+ "queries": [
   {
-   "file": "infant_feet_india.jpg",
-   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/Newborn_baby%E2%80%99s_feet_held_by_family_members%2C_India.jpg/1920px-Newborn_baby%E2%80%99s_feet_held_by_family_members%2C_India.jpg"
+   "out": "e2_irula",
+   "url": "https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrnamespace=6&gsrlimit=40&gsrsearch=Irula&prop=imageinfo&iiprop=url|extmetadata|size&iiurlwidth=1600"
+  },
+  {
+   "out": "e2_irula2",
+   "url": "https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrnamespace=6&gsrlimit=40&gsrsearch=Irular%20tribe&prop=imageinfo&iiprop=url|extmetadata|size&iiurlwidth=1600"
+  },
+  {
+   "out": "e2_paniya",
+   "url": "https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrnamespace=6&gsrlimit=40&gsrsearch=Paniya%20tribe&prop=imageinfo&iiprop=url|extmetadata|size&iiurlwidth=1600"
+  },
+  {
+   "out": "e2_paniyan",
+   "url": "https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrnamespace=6&gsrlimit=40&gsrsearch=Paniyan%20Wayanad&prop=imageinfo&iiprop=url|extmetadata|size&iiurlwidth=1600"
+  },
+  {
+   "out": "e2_onge",
+   "url": "https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrnamespace=6&gsrlimit=40&gsrsearch=Onge%20Andaman&prop=imageinfo&iiprop=url|extmetadata|size&iiurlwidth=1600"
+  },
+  {
+   "out": "e2_andaman",
+   "url": "https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrnamespace=6&gsrlimit=40&gsrsearch=Andamanese%2019th%20century&prop=imageinfo&iiprop=url|extmetadata|size&iiurlwidth=1600"
+  },
+  {
+   "out": "e2_attappadi_people",
+   "url": "https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrnamespace=6&gsrlimit=40&gsrsearch=Attappadi%20tribal&prop=imageinfo&iiprop=url|extmetadata|size&iiurlwidth=1600"
+  },
+  {
+   "out": "e2_kerala_crowd",
+   "url": "https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrnamespace=6&gsrlimit=40&gsrsearch=Kerala%20crowd%20people&prop=imageinfo&iiprop=url|extmetadata|size&iiurlwidth=1600"
+  },
+  {
+   "out": "e2_andaman_island",
+   "url": "https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrnamespace=6&gsrlimit=40&gsrsearch=Little%20Andaman%20island%20aerial&prop=imageinfo&iiprop=url|extmetadata|size&iiurlwidth=1600"
   }
- ]
+ ],
+ "downloads": [],
+ "files": []
 }
