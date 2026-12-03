@@ -1,4 +1,7 @@
-query ok dec03_pepper
-query ok dec03_cardamom
-query ok dec03_cocoa
-query ok dec03_clove
+download ok sp_pepper_basket.jpg 1600x900
+download ok sp_peppercorns.jpg 1600x1200
+download ok sp_green_pepper.jpg 1600x1200
+download ok sp_cardamom_pods.jpg 1600x1067
+download ok sp_cocoa_tree.jpg 1600x1200
+download ok sp_clove_close.jpg 1600x1067
+download ok sp_cloves_drying.jpg 1600x972
