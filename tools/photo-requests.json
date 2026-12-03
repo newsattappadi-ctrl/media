@@ -1,10 +1,21 @@
 {
- "queries": [],
- "downloads": [
+ "queries": [
   {
-   "file": "e3i_irula_elder.jpg",
-   "url": "https://pikaso.cdnpk.net/private/production/6241496551/render.png?token=exp=1796515200~hmac=50a7c24c20d5f3dd2cb20fa1fb89063d870d032154830012b21d2a8830037918"
+   "out": "dec03_pepper",
+   "url": "https://commons.wikimedia.org/w/api.php?action=query&generator=search&gsrsearch=black+pepper+spice+filetype%3Abitmap&gsrnamespace=6&gsrlimit=40&prop=imageinfo&iiprop=url%7Cextmetadata%7Csize%7Cmime&iiextmetadatafilter=LicenseShortName%7CArtist%7CImageDescription&iiurlwidth=1600&format=json"
+  },
+  {
+   "out": "dec03_cardamom",
+   "url": "https://commons.wikimedia.org/w/api.php?action=query&generator=search&gsrsearch=cardamom+pods+filetype%3Abitmap&gsrnamespace=6&gsrlimit=40&prop=imageinfo&iiprop=url%7Cextmetadata%7Csize%7Cmime&iiextmetadatafilter=LicenseShortName%7CArtist%7CImageDescription&iiurlwidth=1600&format=json"
+  },
+  {
+   "out": "dec03_cocoa",
+   "url": "https://commons.wikimedia.org/w/api.php?action=query&generator=search&gsrsearch=cocoa+pod+filetype%3Abitmap&gsrnamespace=6&gsrlimit=40&prop=imageinfo&iiprop=url%7Cextmetadata%7Csize%7Cmime&iiextmetadatafilter=LicenseShortName%7CArtist%7CImageDescription&iiurlwidth=1600&format=json"
+  },
+  {
+   "out": "dec03_clove",
+   "url": "https://commons.wikimedia.org/w/api.php?action=query&generator=search&gsrsearch=cloves+spice+filetype%3Abitmap&gsrnamespace=6&gsrlimit=40&prop=imageinfo&iiprop=url%7Cextmetadata%7Csize%7Cmime&iiextmetadatafilter=LicenseShortName%7CArtist%7CImageDescription&iiurlwidth=1600&format=json"
   }
  ],
- "files": []
+ "downloads": []
 }
