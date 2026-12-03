@@ -1,1 +1,4 @@
-download ok e3i_irula_elder.jpg 905x1600
+query ok dec03_pepper
+query ok dec03_cardamom
+query ok dec03_cocoa
+query ok dec03_clove
