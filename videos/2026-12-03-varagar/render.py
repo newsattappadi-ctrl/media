@@ -98,18 +98,34 @@ def endcard(path):
 
 # ---------------- 2026-11-25 stories ----------------
 STORIES = {
- 'E': dict(
-   headline='ചുരത്തിൽ കുരുക്ക്, ആംബുലൻസും കുടുങ്ങി',
-   place='മന്ദംപെട്ടി · അട്ടപ്പാടി', credit='ദൃശ്യങ്ങൾ: കുമാർ അട്ടപ്പാടി', full=True,
-   opener=('ചുരം', ['അട്ടപ്പാടി ചുരത്തിൽ കുരുക്ക്', 'ആംബുലൻസും കുടുങ്ങി']),
+ 'G': dict(
+   headline='140 കോടിയുടെ റോഡ്, പാലം മാത്രം പണിതില്ല',
+   place='ആലാമരം · പുതൂർ പഞ്ചായത്ത്', credit='ദൃശ്യങ്ങൾ: കുമാർ അട്ടപ്പാടി', full=False,
+   opener=('താവളം–മുള്ളി റോഡ്', ['140 കോടിയുടെ റോഡ്', 'പാലം മാത്രം പണിതില്ല']),
    segs=[
-     dict(vo='f0.wav', lead=0.6, open=True, vis=[('v1.mp4', 1.0)]),
-     dict(vo='f1.wav', cap='മന്ദംപെട്ടിയിൽ തടി ലോഡ് പിക്കപ്പിന്റെ ലീഫ് പൊട്ടി', vis=[('a1.jpg', 0), ('a2.jpg', 0)]),
-     dict(vo='f2.wav', cap='12.30 വരെ പ്രധാന പാതയിൽ ഗതാഗതം തടസ്സപ്പെട്ടു', vis=[('v1.mp4', 25.0)]),
-     dict(vo='f3.wav', cap='മൃതദേഹം ബന്ധുക്കൾ ഒരു കിലോമീറ്റർ ചുമന്നു', vis=[('v1.mp4', 4.0), ('v1.mp4', 12.0)]),
-     dict(vo='f4.wav', cap='തെങ്കര–ആനക്കട്ടി റോഡ് തകർന്ന നിലയിൽ; നടപടിയില്ല', vis=[('v1.mp4', 18.0), ('v1.mp4', 31.0)]),
+     dict(vo='g0.wav', lead=0.6, open=True, vis=[('c09.mp4', 1.0), ('c11.mp4', 1.0)]),
+     dict(vo='g1.wav', cap='വരഗാർ പുഴയ്ക്ക് കുറുകെ 70 വർഷം പഴക്കമുള്ള പാലം', vis=[('c13.mp4', 1.0), ('c06.mp4', 1.0), ('c15.mp4', 1.0)]),
+     dict(vo='g2.wav', cap='ഫണ്ട് റിവൈസ് ചെയ്യണമെന്ന് കരാറുകാരൻ', vis=[('c03.mp4', 2.0), ('c14.mp4', 1.0)]),
+     dict(vo='g3.wav', cap='27 കി.മീ റോഡ്, 140 കോടി ചെലവ്', vis=[('c04.mp4', 1.0), ('c01.mp4', 1.0), ('c05.mp4', 1.0)]),
+     dict(vo='g4.wav', cap='10 ടണ്ണിന് മുകളിൽ വാഹനങ്ങൾക്ക് വിലക്ക്', vis=[('c17.mp4', 1.0), ('c08.mp4', 1.0), ('c07.mp4', 1.0), ('c12.mp4', 1.0)]),
+     dict(bite=('c20.mp4', 23.0, 10.2), name='നാട്ടുകാരൻ', role='ആലാമരം'),
+     dict(vo='g5.wav', cap='പുതിയ പാലം ഉടൻ വേണമെന്ന് നാട്ടുകാർ', vis=[('c19.mp4', 1.0), ('c02.mp4', 1.0)]),
    ]),
 }
+
+def render_bite(i, seg, st, tmp):
+    out = f'{tmp}/seg{i:02d}.mp4'; png = f'{tmp}/ov{i:02d}.png'
+    im = base2(st); lower_third(im, seg['name'], seg['role']); im.save(png)
+    clip, ss, d = seg['bite']
+    fy = VID_Y + (VID_H-608)//2
+    fc = (f"[0:v]trim=start={ss}:duration={d},setpts=PTS-STARTPTS,fps={FPS},split[a][b];"
+          f"[a]scale={W}:{H}:force_original_aspect_ratio=increase,crop={W}:{H},boxblur=24:2,eq=brightness=-0.18[bg];"
+          f"[b]scale={W}:608,setsar=1[fg];[bg][fg]overlay=0:{fy},setsar=1[v];[v][1:v]overlay=0:0[o];"
+          f"[0:a]atrim=start={ss}:duration={d},asetpts=PTS-STARTPTS,highpass=f=90,loudnorm=I=-16:TP=-1.5,aresample=48000[ao]")
+    cmd = ['ffmpeg','-v','error','-y','-i',clip,'-loop','1','-i',png,'-filter_complex',fc,'-map','[o]','-map','[ao]','-t',str(d),
+           '-c:v','libx264','-preset','veryfast','-crf','20','-pix_fmt','yuv420p','-r',str(FPS),'-c:a','aac','-ar','48000','-ac','2',out]
+    subprocess.run(cmd, check=True)
+    return out, dur(out), 'bite'
 
 def base2(st):
     global CREDIT, PLACE
@@ -171,7 +187,7 @@ def render_seg2(i, seg, st, tmp):
 
 def main2(key, OUT):
     st = STORIES[key]; tmp = f'tmp_{key}'; os.makedirs(tmp, exist_ok=True)
-    parts = [render_seg2(i, s, st, tmp) for i, s in enumerate(st['segs'])]
+    parts = [render_bite(i, s, st, tmp) if s.get('bite') else render_seg2(i, s, st, tmp) for i, s in enumerate(st['segs'])]
     endcard(f'{tmp}/end.png')
     subprocess.run(['ffmpeg','-v','error','-y','-loop','1','-i',f'{tmp}/end.png','-f','lavfi','-i','anullsrc=r=48000:cl=stereo','-t','3','-c:v','libx264','-preset','veryfast','-pix_fmt','yuv420p','-r',str(FPS),'-c:a','aac','-ar','48000','-ac','2',f'{tmp}/end.mp4'], check=True)
     parts.append((f'{tmp}/end.mp4', 3.0, 'end'))
@@ -180,7 +196,7 @@ def main2(key, OUT):
     subprocess.run(['ffmpeg','-v','error','-y','-f','concat','-safe','0','-i',f'{tmp}/list.txt','-c','copy',f'{tmp}/joined.mp4'], check=True)
     t = 0.0; terms = []
     for i, (_, d, kind) in enumerate(parts):
-        v = 0.35 if kind == 'end' else 0.08
+        v = 0.35 if kind == 'end' else (0.02 if kind == 'bite' else 0.08)
         terms.append(f"between(t,{t:.3f},{t+d:.3f})*{v}"); t += d
     total = t
     vol = '+'.join(terms) + "+lt(t,0.6)*0.2"
