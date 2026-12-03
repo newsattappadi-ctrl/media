@@ -109,7 +109,7 @@ STORIES = {
      dict(vo='g3.wav', cap='27 കി.മീ റോഡ്, 140 കോടി ചെലവ്', vis=[('c04.mp4', 1.0), ('c01.mp4', 1.0), ('c05.mp4', 1.0)]),
      dict(vo='g4.wav', cap='10 ടണ്ണിന് മുകളിൽ വാഹനങ്ങൾക്ക് വിലക്ക്', vis=[('c17.mp4', 1.0), ('c08.mp4', 1.0), ('c07.mp4', 1.0), ('c12.mp4', 1.0)]),
      dict(bite=('c20.mp4', 23.0, 10.2), name='നാട്ടുകാരൻ', role='ആലാമരം'),
-     dict(vo='g5.wav', cap='പുതിയ പാലം ഉടൻ വേണമെന്ന് നാട്ടുകാർ', vis=[('c19.mp4', 1.0), ('c02.mp4', 1.0)]),
+     dict(vo='g5.wav', lead=0.3, tail=0.9, cap='പുതിയ പാലം ഉടൻ വേണമെന്ന് നാട്ടുകാർ', vis=[('c19.mp4', 1.0), ('c02.mp4', 1.0)]),
    ]),
 }
 
@@ -167,7 +167,7 @@ def vchain2(inp, src, ss, d, label, full, zoom=1.0):
 def render_seg2(i, seg, st, tmp):
     out = f'{tmp}/seg{i:02d}.mp4'; png = f'{tmp}/ov{i:02d}.png'
     im = base2(st)
-    lead = seg.get('lead', 0.0); vd = dur(seg['vo']); d = lead+vd+0.35
+    lead = seg.get('lead', 0.0); vd = dur(seg['vo']); d = lead+vd+seg.get('tail',0.35)
     if seg.get('open'): opener(im, *st['opener'])
     if seg.get('cap'): caption(im, seg['cap'])
     im.save(png)
@@ -179,7 +179,7 @@ def render_seg2(i, seg, st, tmp):
         fc.append(vchain2(k, clip, ss, part+0.05, f'p{k}', st.get('full'), zoom))
     fc.append(''.join(f'[p{k}]' for k in range(n)) + f'concat=n={n}:v=1:a=0[v]')
     fc.append(f'[v][{n}:v]overlay=0:0[o]')
-    fc.append(f"[{n+1}:a]adelay={int(lead*1000)}|{int(lead*1000)},apad,atrim=duration={d},loudnorm=I=-16:TP=-1.5,aresample=48000[a]")
+    fc.append(f"[{n+1}:a]adelay={int(lead*1000)}|{int(lead*1000)},apad=whole_dur={max(d,5)},loudnorm=I=-16:TP=-1.5,aresample=48000,atrim=duration={d}[a]")
     cmd = ['ffmpeg','-v','error','-y'] + ins + ['-loop','1','-i',png,'-i',seg['vo'],'-filter_complex',';'.join(fc),'-map','[o]','-map','[a]','-t',str(d),
            '-c:v','libx264','-preset','veryfast','-crf','20','-pix_fmt','yuv420p','-r',str(FPS),'-c:a','aac','-ar','48000','-ac','2',out]
     subprocess.run(cmd, check=True)
