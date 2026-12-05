@@ -1,33 +1,13 @@
 {
- "queries": [],
- "downloads": [
+ "queries": [
   {
-   "file": "sp_pepper_basket.jpg",
-   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c3/Basket_of_black_pepper.jpg/1920px-Basket_of_black_pepper.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+   "out": "x_cardamom_dec5",
+   "url": "https://commons.wikimedia.org/w/api.php?action=query&generator=search&gsrsearch=cardamom+filetype%3Abitmap&gsrnamespace=6&gsrlimit=40&prop=imageinfo&iiprop=url%7Cextmetadata%7Csize%7Cmime&iiextmetadatafilter=LicenseShortName%7CArtist%7CImageDescription&iiurlwidth=1600&format=json"
   },
   {
-   "file": "sp_peppercorns.jpg",
-   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/Black_Peppercorns.jpg/1920px-Black_Peppercorns.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
-  },
-  {
-   "file": "sp_green_pepper.jpg",
-   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0b/Green_pepper_drupe.jpg/1920px-Green_pepper_drupe.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
-  },
-  {
-   "file": "sp_cardamom_pods.jpg",
-   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/ba/Cardamom_Pods_%284157454523%29.jpg/1920px-Cardamom_Pods_%284157454523%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
-  },
-  {
-   "file": "sp_cocoa_tree.jpg",
-   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/43/Theobroma_cacao_2.jpg/1920px-Theobroma_cacao_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
-  },
-  {
-   "file": "sp_clove_close.jpg",
-   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ed/Clove_close_up.jpg/1920px-Clove_close_up.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
-  },
-  {
-   "file": "sp_cloves_drying.jpg",
-   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/31/Cloves_drying.jpg/1920px-Cloves_drying.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+   "out": "x_cardamom_plant_dec5",
+   "url": "https://commons.wikimedia.org/w/api.php?action=query&generator=search&gsrsearch=Elettaria+cardamomum+filetype%3Abitmap&gsrnamespace=6&gsrlimit=40&prop=imageinfo&iiprop=url%7Cextmetadata%7Csize%7Cmime&iiextmetadatafilter=LicenseShortName%7CArtist%7CImageDescription&iiurlwidth=1600&format=json"
   }
- ]
+ ],
+ "downloads": []
 }
