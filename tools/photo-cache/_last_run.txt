@@ -1,7 +1,2 @@
-download ok sp_pepper_basket.jpg 1600x900
-download ok sp_peppercorns.jpg 1600x1200
-download ok sp_green_pepper.jpg 1600x1200
-download ok sp_cardamom_pods.jpg 1600x1067
-download ok sp_cocoa_tree.jpg 1600x1200
-download ok sp_clove_close.jpg 1600x1067
-download ok sp_cloves_drying.jpg 1600x972
+query ok x_cardamom_dec5
+query ok x_cardamom_plant_dec5
