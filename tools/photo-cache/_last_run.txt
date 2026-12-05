@@ -1,2 +1,3 @@
-query ok x_cardamom_dec5
-query ok x_cardamom_plant_dec5
+download ok sp_cardamom_plant_a.jpg 1600x1600
+download ok sp_cardamom_vinayaraj.jpg 1600x1265
+download ok sp_cardamom_plant_b.jpg 1600x1200
