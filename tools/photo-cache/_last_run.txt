@@ -1,3 +1,6 @@
-download ok sp_cardamom_plant_a.jpg 1600x1600
-download ok sp_cardamom_vinayaraj.jpg 1600x1265
-download ok sp_cardamom_plant_b.jpg 1600x1200
+query ok x_goat_attappadi_dec6
+query ok x_goat_attapadi_black_dec6
+query ok x_goat_kerala_dec6
+query ok x_cardamom_dec6
+query ok x_kottathara_dec6
+query ok x_agali_dec6
