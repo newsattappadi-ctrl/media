@@ -1,6 +1,3 @@
-query ok x_goat_attappadi_dec6
-query ok x_goat_attapadi_black_dec6
-query ok x_goat_kerala_dec6
-query ok x_cardamom_dec6
-query ok x_kottathara_dec6
-query ok x_agali_dec6
+download ok sp_cardamom_valke1.jpg 1600x1200
+download ok sp_cardamom_valke2.jpg 1600x899
+download ok sp_cardamom_bloom.jpg 1600x900
