@@ -1,29 +1,17 @@
 {
- "queries": [
+ "queries": [],
+ "downloads": [
   {
-   "out": "x_goat_attappadi_dec6",
-   "url": "https://commons.wikimedia.org/w/api.php?action=query&generator=search&gsrsearch=Attappadi+goat+filetype%3Abitmap&gsrnamespace=6&gsrlimit=40&prop=imageinfo&iiprop=url%7Cextmetadata%7Csize%7Cmime&iiextmetadatafilter=LicenseShortName%7CArtist%7CImageDescription&iiurlwidth=1600&format=json"
+   "file": "sp_cardamom_valke1.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6d/Elettaria_cardamomum_%285597842869%29.jpg/1920px-Elettaria_cardamomum_%285597842869%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
   },
   {
-   "out": "x_goat_attapadi_black_dec6",
-   "url": "https://commons.wikimedia.org/w/api.php?action=query&generator=search&gsrsearch=Attapadi+black+goat+filetype%3Abitmap&gsrnamespace=6&gsrlimit=40&prop=imageinfo&iiprop=url%7Cextmetadata%7Csize%7Cmime&iiextmetadatafilter=LicenseShortName%7CArtist%7CImageDescription&iiurlwidth=1600&format=json"
+   "file": "sp_cardamom_valke2.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d9/Elettaria_cardamomum_%285597919329%29.jpg/1920px-Elettaria_cardamomum_%285597919329%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
   },
   {
-   "out": "x_goat_kerala_dec6",
-   "url": "https://commons.wikimedia.org/w/api.php?action=query&generator=search&gsrsearch=goat+Kerala+filetype%3Abitmap&gsrnamespace=6&gsrlimit=40&prop=imageinfo&iiprop=url%7Cextmetadata%7Csize%7Cmime&iiextmetadatafilter=LicenseShortName%7CArtist%7CImageDescription&iiurlwidth=1600&format=json"
-  },
-  {
-   "out": "x_cardamom_dec6",
-   "url": "https://commons.wikimedia.org/w/api.php?action=query&generator=search&gsrsearch=Elettaria+cardamomum+filetype%3Abitmap&gsrnamespace=6&gsrlimit=40&prop=imageinfo&iiprop=url%7Cextmetadata%7Csize%7Cmime&iiextmetadatafilter=LicenseShortName%7CArtist%7CImageDescription&iiurlwidth=1600&format=json"
-  },
-  {
-   "out": "x_kottathara_dec6",
-   "url": "https://commons.wikimedia.org/w/api.php?action=query&generator=search&gsrsearch=Kottathara+hospital+Attappadi+filetype%3Abitmap&gsrnamespace=6&gsrlimit=40&prop=imageinfo&iiprop=url%7Cextmetadata%7Csize%7Cmime&iiextmetadatafilter=LicenseShortName%7CArtist%7CImageDescription&iiurlwidth=1600&format=json"
-  },
-  {
-   "out": "x_agali_dec6",
-   "url": "https://commons.wikimedia.org/w/api.php?action=query&generator=search&gsrsearch=Agali+Attappadi+filetype%3Abitmap&gsrnamespace=6&gsrlimit=40&prop=imageinfo&iiprop=url%7Cextmetadata%7Csize%7Cmime&iiextmetadatafilter=LicenseShortName%7CArtist%7CImageDescription&iiurlwidth=1600&format=json"
+   "file": "sp_cardamom_bloom.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6e/Elettaria_cardamomum_Flowers_and_Blooms.jpg/1920px-Elettaria_cardamomum_Flowers_and_Blooms.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
   }
- ],
- "downloads": []
+ ]
 }
