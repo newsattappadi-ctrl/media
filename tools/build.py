@@ -74,6 +74,7 @@ FOOT = '''<div class="foot"><div class="logo"><img src="brand/logo.jpg"><div cla
 CSS += """
 .photo{position:relative;margin-top:22px;height:500px;border-radius:22px;overflow:hidden;border:4px solid var(--grey)}
 .photo img{width:100%;height:100%;object-fit:cover;display:block}
+.pcredit:empty{display:none}
 .pcredit{position:absolute;right:0;bottom:0;background:rgba(15,58,77,.82);color:#fff;font-family:BC,MJ;font-size:20px;padding:6px 14px 3px;border-top-left-radius:12px}
 .ptag{position:absolute;left:0;top:0;background:var(--blue);color:#fff;font-family:MJ;font-weight:700;font-size:24px;padding:9px 18px 5px;border-bottom-right-radius:14px}
 .head.hp{margin-top:20px;padding:28px 40px 22px}
@@ -112,7 +113,7 @@ def render(s):
         if s.get('photo'):
             tagp = f'<span class="ptag">{s["photo_tag"]}</span>' if s.get('photo_tag') else ''
             return (f'<div class="photo"><img src="{s["photo"]}" style="object-position:{s.get("photo_pos","center")}">{tagp}'
-                    f'<span class="pcredit">ചിത്രം: {s["credit"]}</span></div>'
+                    f'<span class="pcredit">{("ചിത്രം: " + s["credit"]) if s.get("credit") else ""}</span></div>'
                     f'<div class="head hp"><h1 class="hsm">{s["title"]}</h1><p>{s.get("kicker","")}</p></div>'
                     f'<div class="sub ssm">{s["summary"]}</div><div class="src">അവലംബം: {s["source"]}</div>'
                     + ('' if s.get('single') else '<div class="swipe">വിശദാംശങ്ങൾ ➜</div>'))
@@ -122,7 +123,7 @@ def render(s):
     if t == 'weather':
         w = s['weather']
         return (f'<div class="photo"><img src="{s["photo"]}" style="object-position:{s.get("photo_pos","center")}">'
-                f'<span class="pcredit">ചിത്രം: {s["credit"]}</span></div>'
+                f'<span class="pcredit">{("ചിത്രം: " + s["credit"]) if s.get("credit") else ""}</span></div>'
                 f'<div class="head hp"><h2>{s["title"]}</h2></div>'
                 f'<div class="wxrow"><div class="big">{w["high"]}° <small>/ {w["low"]}°</small></div>'
                 f'<div class="line">കൂടിയത് / കുറഞ്ഞത്<br>മഴ സാധ്യത {w["rain"]}%</div></div>'
@@ -130,13 +131,13 @@ def render(s):
     if t == 'prices':
         rows = ''.join(f'<div class="prow"><span>{p["name"]}<em>{p.get("note","")}</em></span><b>{p["value"]}</b></div>' for p in s['prices'])
         return (f'<div class="photo psm"><img src="{s["photo"]}" style="object-position:{s.get("photo_pos","center")}">'
-                f'<span class="pcredit">ചിത്രം: {s["credit"]}</span></div>'
+                f'<span class="pcredit">{("ചിത്രം: " + s["credit"]) if s.get("credit") else ""}</span></div>'
                 f'<div class="head hp"><h2>{s["title"]}</h2></div>{rows}<div class="src">{s.get("note","")}</div>')
     if t == 'photopoints':
         tagp = f'<span class="ptag">{s.get("photo_tag","പ്രതീകാത്മക ചിത്രം")}</span>'
         punch = f'<div class="punch">{s["punch"]}</div>' if s.get('punch') else ''
         return (f'<div class="photo pmd"><img src="{s["photo"]}" style="object-position:{s.get("photo_pos","center")}">{tagp}'
-                f'<span class="pcredit">ചിത്രം: {s["credit"]}</span></div>'
+                f'<span class="pcredit">{("ചിത്രം: " + s["credit"]) if s.get("credit") else ""}</span></div>'
                 f'<div class="head hp"><h2>{s["title"]}</h2></div>' + pts(s['points']).replace('class="pts"','class="pts psm2"') + punch)
     if t == 'points':
         return f'<div class="head"><h2>{s["title"]}</h2></div>' + pts(s['points'])
