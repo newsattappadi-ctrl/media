@@ -1,6 +1,4 @@
-download ok sp_cardamom_fl2.jpg 1600x1200
-download ok sp_cardamom_fl3.jpg 1600x1200
-download ok sp_cardamom_v03.jpg 1388x1600
-download ok sp_cardamom_v04.jpg 995x1600
-download ok sp_cardamom_plant_a.jpg 1600x1200
-download ok sp_cardamom_plants_in.jpg 1600x1064
+query ok irula_dance
+query ok attappadi_tribal_dance
+query ok tribal_drum_kerala
+query ok honey_comb_forest
