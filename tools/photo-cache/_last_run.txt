@@ -1,4 +1,7 @@
-query ok irula_dance
-query ok attappadi_tribal_dance
-query ok tribal_drum_kerala
-query ok honey_comb_forest
+query ok raorchestes
+query ok habenaria
+query ok impatiens_kerala
+query ok siruvani
+query ok muthikulam
+query ok hedyotis
+query ok shrub_frog
