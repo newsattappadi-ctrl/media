@@ -1,20 +1,32 @@
 {
  "queries": [
   {
-   "out": "irula_dance",
-   "url": "https://commons.wikimedia.org/w/api.php?action=query&generator=search&gsrsearch=Irula+dance+filetype%3Abitmap&gsrnamespace=6&gsrlimit=40&prop=imageinfo&iiprop=url%7Cextmetadata%7Csize%7Cmime&iiextmetadatafilter=LicenseShortName%7CArtist%7CImageDescription&iiurlwidth=1600&format=json"
+   "out": "raorchestes",
+   "url": "https://commons.wikimedia.org/w/api.php?action=query&generator=search&gsrsearch=Raorchestes+filetype%3Abitmap&gsrnamespace=6&gsrlimit=40&prop=imageinfo&iiprop=url%7Cextmetadata%7Csize%7Cmime&iiextmetadatafilter=LicenseShortName%7CArtist%7CImageDescription&iiurlwidth=1600&format=json"
   },
   {
-   "out": "attappadi_tribal_dance",
-   "url": "https://commons.wikimedia.org/w/api.php?action=query&generator=search&gsrsearch=Attappadi+tribal+filetype%3Abitmap&gsrnamespace=6&gsrlimit=40&prop=imageinfo&iiprop=url%7Cextmetadata%7Csize%7Cmime&iiextmetadatafilter=LicenseShortName%7CArtist%7CImageDescription&iiurlwidth=1600&format=json"
+   "out": "habenaria",
+   "url": "https://commons.wikimedia.org/w/api.php?action=query&generator=search&gsrsearch=Habenaria+Kerala+orchid+filetype%3Abitmap&gsrnamespace=6&gsrlimit=40&prop=imageinfo&iiprop=url%7Cextmetadata%7Csize%7Cmime&iiextmetadatafilter=LicenseShortName%7CArtist%7CImageDescription&iiurlwidth=1600&format=json"
   },
   {
-   "out": "tribal_drum_kerala",
-   "url": "https://commons.wikimedia.org/w/api.php?action=query&generator=search&gsrsearch=tribal+dance+Kerala+drum+filetype%3Abitmap&gsrnamespace=6&gsrlimit=40&prop=imageinfo&iiprop=url%7Cextmetadata%7Csize%7Cmime&iiextmetadatafilter=LicenseShortName%7CArtist%7CImageDescription&iiurlwidth=1600&format=json"
+   "out": "impatiens_kerala",
+   "url": "https://commons.wikimedia.org/w/api.php?action=query&generator=search&gsrsearch=Impatiens+Western+Ghats+Kerala+filetype%3Abitmap&gsrnamespace=6&gsrlimit=40&prop=imageinfo&iiprop=url%7Cextmetadata%7Csize%7Cmime&iiextmetadatafilter=LicenseShortName%7CArtist%7CImageDescription&iiurlwidth=1600&format=json"
   },
   {
-   "out": "honey_comb_forest",
-   "url": "https://commons.wikimedia.org/w/api.php?action=query&generator=search&gsrsearch=wild+honey+comb+India+forest+filetype%3Abitmap&gsrnamespace=6&gsrlimit=40&prop=imageinfo&iiprop=url%7Cextmetadata%7Csize%7Cmime&iiextmetadatafilter=LicenseShortName%7CArtist%7CImageDescription&iiurlwidth=1600&format=json"
+   "out": "siruvani",
+   "url": "https://commons.wikimedia.org/w/api.php?action=query&generator=search&gsrsearch=Siruvani+filetype%3Abitmap&gsrnamespace=6&gsrlimit=40&prop=imageinfo&iiprop=url%7Cextmetadata%7Csize%7Cmime&iiextmetadatafilter=LicenseShortName%7CArtist%7CImageDescription&iiurlwidth=1600&format=json"
+  },
+  {
+   "out": "muthikulam",
+   "url": "https://commons.wikimedia.org/w/api.php?action=query&generator=search&gsrsearch=Muthikulam+filetype%3Abitmap&gsrnamespace=6&gsrlimit=40&prop=imageinfo&iiprop=url%7Cextmetadata%7Csize%7Cmime&iiextmetadatafilter=LicenseShortName%7CArtist%7CImageDescription&iiurlwidth=1600&format=json"
+  },
+  {
+   "out": "hedyotis",
+   "url": "https://commons.wikimedia.org/w/api.php?action=query&generator=search&gsrsearch=Hedyotis+Kerala+filetype%3Abitmap&gsrnamespace=6&gsrlimit=40&prop=imageinfo&iiprop=url%7Cextmetadata%7Csize%7Cmime&iiextmetadatafilter=LicenseShortName%7CArtist%7CImageDescription&iiurlwidth=1600&format=json"
+  },
+  {
+   "out": "shrub_frog",
+   "url": "https://commons.wikimedia.org/w/api.php?action=query&generator=search&gsrsearch=shrub+frog+Western+Ghats+filetype%3Abitmap&gsrnamespace=6&gsrlimit=40&prop=imageinfo&iiprop=url%7Cextmetadata%7Csize%7Cmime&iiextmetadatafilter=LicenseShortName%7CArtist%7CImageDescription&iiurlwidth=1600&format=json"
   }
  ],
  "downloads": []
