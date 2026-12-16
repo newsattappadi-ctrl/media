@@ -1,7 +1,4 @@
-query ok raorchestes
-query ok habenaria
-query ok impatiens_kerala
-query ok siruvani
-query ok muthikulam
-query ok hedyotis
-query ok shrub_frog
+download ok f_raorchestes_anili.jpg 1600x1067
+download ok f_siruvani_cloudy.jpg 1600x900
+download ok f_siruvani_flora_1.jpg 1600x1066
+download ok f_siruvani_flora_2.jpg 1600x1066
