@@ -1,4 +1,6 @@
-download ok f_raorchestes_anili.jpg 1600x1067
-download ok f_siruvani_cloudy.jpg 1600x900
-download ok f_siruvani_flora_1.jpg 1600x1066
-download ok f_siruvani_flora_2.jpg 1600x1066
+query ok megaderma
+query ok horseshoe_bat
+query ok cardamom
+query ok black_pepper
+query ok gabbro_rock
+query ok attappadi_hills
