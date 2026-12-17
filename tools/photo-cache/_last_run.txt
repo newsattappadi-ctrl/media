@@ -1,6 +1,8 @@
-query ok megaderma
-query ok horseshoe_bat
-query ok cardamom
-query ok black_pepper
-query ok gabbro_rock
-query ok attappadi_hills
+query ok agali_kerala
+query ok dunite_rock
+download ok bat_megaderma_1.jpg 1600x1200
+download ok bat_megaderma_2.jpg 1600x1531
+download ok bat_megaderma_3.jpg 1600x1200
+download ok sp_pepper_dried_1.jpg 1600x1234
+download ok sp_pepper_drupes.jpg 1600x933
+download ok sp_pepper_details.jpg 1600x900
