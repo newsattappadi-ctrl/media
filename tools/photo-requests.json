@@ -1,38 +1,21 @@
 {
  "queries": [
   {
-   "out": "agali_kerala",
-   "url": "https://commons.wikimedia.org/w/api.php?action=query&generator=search&gsrsearch=Agali+Palakkad+filetype%3Abitmap&gsrnamespace=6&gsrlimit=40&prop=imageinfo&iiprop=url%7Cextmetadata%7Csize%7Cmime&iiextmetadatafilter=LicenseShortName%7CArtist%7CImageDescription&iiurlwidth=1600&format=json"
+   "out": "cardamom_q",
+   "url": "https://commons.wikimedia.org/w/api.php?action=query&generator=search&gsrsearch=cardamom+plant+capsules+filetype%3Abitmap&gsrnamespace=6&gsrlimit=40&prop=imageinfo&iiprop=url%7Cextmetadata%7Csize%7Cmime&iiextmetadatafilter=LicenseShortName%7CArtist%7CImageDescription&iiurlwidth=1600&format=json"
   },
   {
-   "out": "dunite_rock",
-   "url": "https://commons.wikimedia.org/w/api.php?action=query&generator=search&gsrsearch=dunite+OR+gabbro+rock+specimen+filetype%3Abitmap&gsrnamespace=6&gsrlimit=40&prop=imageinfo&iiprop=url%7Cextmetadata%7Csize%7Cmime&iiextmetadatafilter=LicenseShortName%7CArtist%7CImageDescription&iiurlwidth=1600&format=json"
+   "out": "cardamom_dry",
+   "url": "https://commons.wikimedia.org/w/api.php?action=query&generator=search&gsrsearch=green+cardamom+pods+filetype%3Abitmap&gsrnamespace=6&gsrlimit=40&prop=imageinfo&iiprop=url%7Cextmetadata%7Csize%7Cmime&iiextmetadatafilter=LicenseShortName%7CArtist%7CImageDescription&iiurlwidth=1600&format=json"
+  },
+  {
+   "out": "kottathara_hosp",
+   "url": "https://commons.wikimedia.org/w/api.php?action=query&generator=search&gsrsearch=Attappadi+hospital+filetype%3Abitmap&gsrnamespace=6&gsrlimit=40&prop=imageinfo&iiprop=url%7Cextmetadata%7Csize%7Cmime&iiextmetadatafilter=LicenseShortName%7CArtist%7CImageDescription&iiurlwidth=1600&format=json"
+  },
+  {
+   "out": "hospital_kerala",
+   "url": "https://commons.wikimedia.org/w/api.php?action=query&generator=search&gsrsearch=Kerala+government+hospital+building+filetype%3Abitmap&gsrnamespace=6&gsrlimit=40&prop=imageinfo&iiprop=url%7Cextmetadata%7Csize%7Cmime&iiextmetadatafilter=LicenseShortName%7CArtist%7CImageDescription&iiurlwidth=1600&format=json"
   }
  ],
- "downloads": [
-  {
-   "file": "bat_megaderma_1.jpg",
-   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ee/Megaderma_spasma_339017559.jpg/1920px-Megaderma_spasma_339017559.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
-  },
-  {
-   "file": "bat_megaderma_2.jpg",
-   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7c/Megaderma_spasma_229603268.jpg/1920px-Megaderma_spasma_229603268.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
-  },
-  {
-   "file": "bat_megaderma_3.jpg",
-   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/da/Megaderma_sp.jpg/1920px-Megaderma_sp.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
-  },
-  {
-   "file": "sp_pepper_dried_1.jpg",
-   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/97/Black_Pepper_IMG_4866_-_02.jpg/1920px-Black_Pepper_IMG_4866_-_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
-  },
-  {
-   "file": "sp_pepper_drupes.jpg",
-   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/Piper_nigrum_-_drupes_-_PMS.jpg/1920px-Piper_nigrum_-_drupes_-_PMS.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
-  },
-  {
-   "file": "sp_pepper_details.jpg",
-   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3a/Black_Pepper_Details.jpg/1920px-Black_Pepper_Details.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
-  }
- ]
+ "downloads": []
 }
