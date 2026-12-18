@@ -1,2 +1,4 @@
-query ok cat_elettaria
-query ok cat_cardamom
+download ok sp_cardamom_fruit_tr.jpg 1600x1200
+download ok sp_cardamom_pods_b.jpg 1600x1200
+download ok sp_cardamom_seeds.jpg 1600x1202
+download ok sp_cardamom_plant_np.jpg 1600x900
