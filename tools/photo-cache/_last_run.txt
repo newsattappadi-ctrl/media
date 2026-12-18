@@ -1,4 +1,2 @@
-query ok cardamom_q
-query ok cardamom_dry
-query ok kottathara_hosp
-query ok hospital_kerala
+query ok cat_elettaria
+query ok cat_cardamom
