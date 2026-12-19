@@ -1,17 +1,17 @@
 {
- "queries": [
+ "queries": [],
+ "downloads": [
   {
-   "out": "leopard_wild",
-   "url": "https://commons.wikimedia.org/w/api.php?action=query&generator=search&gsrsearch=leopard+Kabini+filetype%3Abitmap&gsrnamespace=6&gsrlimit=40&prop=imageinfo&iiprop=url%7Cextmetadata%7Csize%7Cmime&iiextmetadatafilter=LicenseShortName%7CArtist%7CImageDescription&iiurlwidth=1600&format=json"
+   "file": "leopard_nagarhole_a.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/22/A_male_leopard%2C_Nagarahole_TR_AJTJ_P1090065.jpg/1920px-A_male_leopard%2C_Nagarahole_TR_AJTJ_P1090065.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
   },
   {
-   "out": "leopard_wild2",
-   "url": "https://commons.wikimedia.org/w/api.php?action=query&generator=search&gsrsearch=leopard+Nagarhole+filetype%3Abitmap&gsrnamespace=6&gsrlimit=40&prop=imageinfo&iiprop=url%7Cextmetadata%7Csize%7Cmime&iiextmetadatafilter=LicenseShortName%7CArtist%7CImageDescription&iiurlwidth=1600&format=json"
+   "file": "leopard_nagarhole_b.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/06/Leopard_Male_Nagarhole.jpg/1920px-Leopard_Male_Nagarhole.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
   },
   {
-   "out": "leopard_wild3",
-   "url": "https://commons.wikimedia.org/w/api.php?action=query&generator=search&gsrsearch=Indian+leopard+wild+filetype%3Abitmap&gsrnamespace=6&gsrlimit=40&prop=imageinfo&iiprop=url%7Cextmetadata%7Csize%7Cmime&iiextmetadatafilter=LicenseShortName%7CArtist%7CImageDescription&iiurlwidth=1600&format=json"
+   "file": "leopard_dawn.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/Leopard_in_the_dawn.jpg/1920px-Leopard_in_the_dawn.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
   }
- ],
- "downloads": []
+ ]
 }
