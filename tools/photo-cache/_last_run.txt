@@ -1,2 +1,1 @@
-query ok leopard_kerala
-query ok leopard_india
+download ok leopard_kerala_zoo.jpg 1600x1200
