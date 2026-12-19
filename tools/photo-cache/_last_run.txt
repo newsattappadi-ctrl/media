@@ -1,1 +1,3 @@
-download ok leopard_kerala_zoo.jpg 1600x1200
+query ok leopard_wild
+query ok leopard_wild2
+query ok leopard_wild3
