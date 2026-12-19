@@ -1,21 +1,13 @@
 {
- "queries": [],
- "downloads": [
+ "queries": [
   {
-   "file": "sp_cardamom_fruit_tr.jpg",
-   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/Cardamom_inflorescence_and_fruit_IMG20170901151029.jpg/1920px-Cardamom_inflorescence_and_fruit_IMG20170901151029.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+   "out": "leopard_kerala",
+   "url": "https://commons.wikimedia.org/w/api.php?action=query&generator=search&gsrsearch=Indian+leopard+Kerala+filetype%3Abitmap&gsrnamespace=6&gsrlimit=40&prop=imageinfo&iiprop=url%7Cextmetadata%7Csize%7Cmime&iiextmetadatafilter=LicenseShortName%7CArtist%7CImageDescription&iiurlwidth=1600&format=json"
   },
   {
-   "file": "sp_cardamom_pods_b.jpg",
-   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c4/Chhotti_ilachi_%28Punjabi_%E0%A8%9B%E0%A9%8B%E0%A9%B1%E0%A8%9F%E0%A9%80_%E0%A8%87%E0%A8%B2%E0%A8%BE%E0%A8%9A%E0%A9%80%29_%2814580167575%29.jpg/1920px-Chhotti_ilachi_%28Punjabi_%E0%A8%9B%E0%A9%8B%E0%A9%B1%E0%A8%9F%E0%A9%80_%E0%A8%87%E0%A8%B2%E0%A8%BE%E0%A8%9A%E0%A9%80%29_%2814580167575%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
-  },
-  {
-   "file": "sp_cardamom_seeds.jpg",
-   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/Eelaththari_%28Malayalam_%E0%B4%8F%E0%B4%B2%E0%B4%A4%E0%B5%8D%E0%B4%A4%E0%B4%B0%E0%B4%BF%29_%2814393546968%29.jpg/1920px-Eelaththari_%28Malayalam_%E0%B4%8F%E0%B4%B2%E0%B4%A4%E0%B5%8D%E0%B4%A4%E0%B4%B0%E0%B4%BF%29_%2814393546968%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
-  },
-  {
-   "file": "sp_cardamom_plant_np.jpg",
-   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/96/Elettaria_cardamomum_%2824895%29.jpg/1920px-Elettaria_cardamomum_%2824895%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+   "out": "leopard_india",
+   "url": "https://commons.wikimedia.org/w/api.php?action=query&generator=search&gsrsearch=Panthera+pardus+fusca+filetype%3Abitmap&gsrnamespace=6&gsrlimit=40&prop=imageinfo&iiprop=url%7Cextmetadata%7Csize%7Cmime&iiextmetadatafilter=LicenseShortName%7CArtist%7CImageDescription&iiurlwidth=1600&format=json"
   }
- ]
+ ],
+ "downloads": []
 }
