@@ -1,0 +1,18 @@
+{
+"date_label": "24 DEC 2026",
+"slides": [
+{
+"type": "weather",
+"title": "അഗളിയിൽ ഇന്നത്തെ കാലാവസ്ഥ",
+"photo": "../assets/library/t_road_anakatti.jpg",
+"credit": "Jaseem Hamza / Wikimedia Commons (CC BY 3.0)",
+"weather": {
+"high": 29,
+"low": 19,
+"rain": 3
+},
+"note": "ഡിസംബർ 24, വ്യാഴം · ഭാഗികമായി മേഘാവൃതം, മഴയ്ക്ക് സാധ്യതയില്ല · അവലംബം: weather.com · ഫയൽ ചിത്രം: ആനക്കട്ടി റോഡ്, അട്ടപ്പാടി",
+"photo_pos": "center"
+}
+]
+}
