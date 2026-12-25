@@ -1,0 +1,18 @@
+{
+ "date_label": "25 DEC 2026",
+ "slides": [
+  {
+   "type": "weather",
+   "title": "അഗളിയിൽ ഇന്നത്തെ കാലാവസ്ഥ",
+   "photo": "../assets/library/sv_karuvara.jpg",
+   "credit": "നിരക്ഷരൻ / Wikimedia Commons (CC BY-SA 3.0)",
+   "weather": {
+    "high": 29,
+    "low": 21,
+    "rain": 14
+   },
+   "note": "ഡിസംബർ 25, വെള്ളി · ഭാഗികമായി മേഘാവൃതം, മഴ സാധ്യത കുറവ് · അവലംബം: weather.com · ഫയൽ ചിത്രം: കരുവാര വെള്ളച്ചാട്ടം",
+   "photo_pos": "center"
+  }
+ ]
+}
