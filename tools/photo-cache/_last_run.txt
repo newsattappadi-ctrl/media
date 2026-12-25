@@ -1,3 +1,4 @@
-download ok leopard_nagarhole_a.jpg 1600x1200
-download ok leopard_nagarhole_b.jpg 1600x1067
-download ok leopard_dawn.jpg 1600x1163
+query ok d25_goat_attappadi
+query ok d25_goat_attapadi
+query ok d25_goat_kerala_black
+query ok d25_irula_attappadi
