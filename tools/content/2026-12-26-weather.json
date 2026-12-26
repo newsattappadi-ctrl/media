@@ -1,0 +1,14 @@
+{
+ "date_label": "26 DEC 2026",
+ "slides": [
+  {
+   "type": "weather",
+   "title": "അഗളിയിൽ ഇന്നത്തെ കാലാവസ്ഥ",
+   "photo": "../assets/library/sv_bridge.jpg",
+   "credit": "Cj.samson / Wikimedia Commons (CC BY-SA 3.0)",
+   "weather": {"high": 29, "low": 20, "rain": 22},
+   "note": "ഡിസംബർ 26, ശനി · ഭാഗികമായി മേഘാവൃതം, നേരിയ മഴ സാധ്യത · അവലംബം: weather.com · ഫയൽ ചിത്രം: സൈലന്റ് വാലി, സൈരന്ധ്രി",
+   "photo_pos": "center"
+  }
+ ]
+}
