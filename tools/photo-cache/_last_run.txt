@@ -1,4 +1,7 @@
-query ok d25_goat_attappadi
-query ok d25_goat_attapadi
-query ok d25_goat_kerala_black
-query ok d25_irula_attappadi
+query ok d26_goat_attapadi
+query ok d26_black_goat_kerala
+query ok d26_goat_india_cat
+query ok d26_pepper
+query ok d26_spices_market
+query ok d26_nutmeg
+query ok d26_coffee_beans
