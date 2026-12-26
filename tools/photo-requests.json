@@ -1,33 +1,21 @@
 {
- "queries": [
+ "queries": [],
+ "downloads": [
   {
-   "out": "d26_goat_attapadi",
-   "url": "https://commons.wikimedia.org/w/api.php?action=query&generator=search&gsrsearch=Attapadi+goat+filetype%3Abitmap&gsrnamespace=6&gsrlimit=40&prop=imageinfo&iiprop=url%7Cextmetadata%7Csize%7Cmime&iiextmetadatafilter=LicenseShortName%7CArtist%7CImageDescription&iiurlwidth=1600&format=json"
+   "file": "sp_coffee_berries_yercaud.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/19/Coffee_Berries_in_Yercaud%2C_Tamil_Nadu%2C_India.jpg/1920px-Coffee_Berries_in_Yercaud%2C_Tamil_Nadu%2C_India.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
   },
   {
-   "out": "d26_black_goat_kerala",
-   "url": "https://commons.wikimedia.org/w/api.php?action=query&generator=search&gsrsearch=black+goat+Kerala+filetype%3Abitmap&gsrnamespace=6&gsrlimit=40&prop=imageinfo&iiprop=url%7Cextmetadata%7Csize%7Cmime&iiextmetadatafilter=LicenseShortName%7CArtist%7CImageDescription&iiurlwidth=1600&format=json"
+   "file": "sp_coffee_drying_coorg.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c5/Beans_Drying_Coffee_Robusta_Balamuri_Coorg_Feb24_A7C_09491.jpg/1920px-Beans_Drying_Coffee_Robusta_Balamuri_Coorg_Feb24_A7C_09491.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
   },
   {
-   "out": "d26_goat_india_cat",
-   "url": "https://commons.wikimedia.org/w/api.php?action=query&generator=categorymembers&gcmtitle=Category%3AGoats+in+Kerala&gcmtype=file&gcmlimit=50&prop=imageinfo&iiprop=url%7Cextmetadata%7Csize%7Cmime&iiextmetadatafilter=LicenseShortName%7CArtist%7CImageDescription&iiurlwidth=1600&format=json"
+   "file": "sp_cinnamon_kochi.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1a/Cinnamon_sticks_for_sele%2C_Old_Kochi_%2CKerala_2026-09-07.jpg/1920px-Cinnamon_sticks_for_sele%2C_Old_Kochi_%2CKerala_2026-09-07.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
   },
   {
-   "out": "d26_pepper",
-   "url": "https://commons.wikimedia.org/w/api.php?action=query&generator=search&gsrsearch=black+pepper+corns+filetype%3Abitmap&gsrnamespace=6&gsrlimit=40&prop=imageinfo&iiprop=url%7Cextmetadata%7Csize%7Cmime&iiextmetadatafilter=LicenseShortName%7CArtist%7CImageDescription&iiurlwidth=1600&format=json"
-  },
-  {
-   "out": "d26_spices_market",
-   "url": "https://commons.wikimedia.org/w/api.php?action=query&generator=search&gsrsearch=spices+market+Kerala+filetype%3Abitmap&gsrnamespace=6&gsrlimit=40&prop=imageinfo&iiprop=url%7Cextmetadata%7Csize%7Cmime&iiextmetadatafilter=LicenseShortName%7CArtist%7CImageDescription&iiurlwidth=1600&format=json"
-  },
-  {
-   "out": "d26_nutmeg",
-   "url": "https://commons.wikimedia.org/w/api.php?action=query&generator=search&gsrsearch=nutmeg+mace+filetype%3Abitmap&gsrnamespace=6&gsrlimit=40&prop=imageinfo&iiprop=url%7Cextmetadata%7Csize%7Cmime&iiextmetadatafilter=LicenseShortName%7CArtist%7CImageDescription&iiurlwidth=1600&format=json"
-  },
-  {
-   "out": "d26_coffee_beans",
-   "url": "https://commons.wikimedia.org/w/api.php?action=query&generator=search&gsrsearch=coffee+beans+India+filetype%3Abitmap&gsrnamespace=6&gsrlimit=40&prop=imageinfo&iiprop=url%7Cextmetadata%7Csize%7Cmime&iiextmetadatafilter=LicenseShortName%7CArtist%7CImageDescription&iiurlwidth=1600&format=json"
+   "file": "sp_spices_palayam.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5e/Indian_spices%2Cpalayam_market%2Cthiruvananthapuram%2Ckerala.jpg/1920px-Indian_spices%2Cpalayam_market%2Cthiruvananthapuram%2Ckerala.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
   }
- ],
- "downloads": []
+ ]
 }
