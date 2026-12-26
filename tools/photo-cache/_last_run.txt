@@ -1,7 +1,4 @@
-query ok d26_goat_attapadi
-query ok d26_black_goat_kerala
-query ok d26_goat_india_cat
-query ok d26_pepper
-query ok d26_spices_market
-query ok d26_nutmeg
-query ok d26_coffee_beans
+download ok sp_coffee_berries_yercaud.jpg 1600x1067
+download ok sp_coffee_drying_coorg.jpg 1600x1200
+download ok sp_cinnamon_kochi.jpg 1600x1228
+download ok sp_spices_palayam.jpg 1600x900
