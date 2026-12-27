@@ -1,0 +1,14 @@
+{
+ "date_label": "27 DEC 2026",
+ "slides": [
+  {
+   "type": "weather",
+   "title": "അഗളിയിൽ ഇന്നത്തെ കാലാവസ്ഥ",
+   "photo": "../assets/library/v_ghat_c.jpg",
+   "credit": "Nativeplants garden / Wikimedia Commons (CC BY-SA 3.0)",
+   "weather": {"high": 28, "low": 19, "rain": 40},
+   "note": "ഡിസംബർ 27, ഞായർ · പകൽ ചാറ്റൽമഴയ്ക്ക് സാധ്യത, രാത്രി തെളിഞ്ഞ ആകാശം · അവലംബം: The Weather Network · ഫയൽ ചിത്രം: അട്ടപ്പാടി ചുരം റോഡ്",
+   "photo_pos": "center 70%"
+  }
+ ]
+}
