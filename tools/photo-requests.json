@@ -1,21 +1,22 @@
 {
- "queries": [],
+ "queries": [
+  {
+   "out": "d27_attappadi_scenery",
+   "url": "https://commons.wikimedia.org/w/api.php?action=query&generator=search&gsrsearch=Attappadi+filetype%3Abitmap&gsrnamespace=6&gsrlimit=40&prop=imageinfo&iiprop=url%7Cextmetadata%7Csize%7Cmime&iiextmetadatafilter=LicenseShortName%7CArtist%7CImageDescription&iiurlwidth=1600&format=json"
+  },
+  {
+   "out": "d27_silent_valley",
+   "url": "https://commons.wikimedia.org/w/api.php?action=query&generator=search&gsrsearch=Silent+Valley+Kerala+filetype%3Abitmap&gsrnamespace=6&gsrlimit=40&prop=imageinfo&iiprop=url%7Cextmetadata%7Csize%7Cmime&iiextmetadatafilter=LicenseShortName%7CArtist%7CImageDescription&iiurlwidth=1600&format=json"
+  }
+ ],
  "downloads": [
   {
-   "file": "sp_coffee_berries_yercaud.jpg",
-   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/19/Coffee_Berries_in_Yercaud%2C_Tamil_Nadu%2C_India.jpg/1920px-Coffee_Berries_in_Yercaud%2C_Tamil_Nadu%2C_India.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+   "file": "bhavani_pano_2.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/4/4f/Bhavani_River_%40_Attapady_-_panoramio_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
   },
   {
-   "file": "sp_coffee_drying_coorg.jpg",
-   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c5/Beans_Drying_Coffee_Robusta_Balamuri_Coorg_Feb24_A7C_09491.jpg/1920px-Beans_Drying_Coffee_Robusta_Balamuri_Coorg_Feb24_A7C_09491.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
-  },
-  {
-   "file": "sp_cinnamon_kochi.jpg",
-   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1a/Cinnamon_sticks_for_sele%2C_Old_Kochi_%2CKerala_2026-09-07.jpg/1920px-Cinnamon_sticks_for_sele%2C_Old_Kochi_%2CKerala_2026-09-07.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
-  },
-  {
-   "file": "sp_spices_palayam.jpg",
-   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5e/Indian_spices%2Cpalayam_market%2Cthiruvananthapuram%2Ckerala.jpg/1920px-Indian_spices%2Cpalayam_market%2Cthiruvananthapuram%2Ckerala.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+   "file": "bhavani_np_portrait.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e0/Bhavani_river.jpg/1920px-Bhavani_river.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
   }
  ]
 }
