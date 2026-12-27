@@ -1,4 +1,4 @@
-download ok sp_coffee_berries_yercaud.jpg 1600x1067
-download ok sp_coffee_drying_coorg.jpg 1600x1200
-download ok sp_cinnamon_kochi.jpg 1600x1228
-download ok sp_spices_palayam.jpg 1600x900
+query ok d27_attappadi_scenery
+query ok d27_silent_valley
+download ok bhavani_pano_2.jpg 1248x936
+download ok bhavani_np_portrait.jpg 900x1600
