@@ -1,0 +1,14 @@
+{
+ "date_label": "28 DEC 2026",
+ "slides": [
+  {
+   "type": "weather",
+   "title": "അഗളിയിൽ ഇന്നത്തെ കാലാവസ്ഥ",
+   "photo": "../assets/library/wg_hills_from_mannarkkad.jpg",
+   "credit": "Ramesh Kunnappully / Wikimedia Commons (CC BY-SA 3.0)",
+   "weather": {"high": 29, "low": 19, "rain": 10},
+   "note": "ഡിസംബർ 28, തിങ്കൾ · പകൽ നല്ല വെയിൽ, രാത്രി തെളിഞ്ഞ ആകാശം · അവലംബം: The Weather Network · ഫയൽ ചിത്രം: മണ്ണാർക്കാട് നിന്നുള്ള അട്ടപ്പാടി മലനിരകൾ",
+   "photo_pos": "center 60%"
+  }
+ ]
+}
