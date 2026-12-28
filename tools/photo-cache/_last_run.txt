@@ -1,4 +1,3 @@
-query ok d27_attappadi_scenery
-query ok d27_silent_valley
-download ok bhavani_pano_2.jpg 1248x936
-download ok bhavani_np_portrait.jpg 900x1600
+download ok attappadi_varakkallu.jpg 900x1600
+download ok wg_hills_from_mannarkkad.jpg 1600x900
+download ok attappadi_red_leaf_tree.jpg 1200x1600
