@@ -1,22 +1,8 @@
 {
- "queries": [
-  {
-   "out": "d27_attappadi_scenery",
-   "url": "https://commons.wikimedia.org/w/api.php?action=query&generator=search&gsrsearch=Attappadi+filetype%3Abitmap&gsrnamespace=6&gsrlimit=40&prop=imageinfo&iiprop=url%7Cextmetadata%7Csize%7Cmime&iiextmetadatafilter=LicenseShortName%7CArtist%7CImageDescription&iiurlwidth=1600&format=json"
-  },
-  {
-   "out": "d27_silent_valley",
-   "url": "https://commons.wikimedia.org/w/api.php?action=query&generator=search&gsrsearch=Silent+Valley+Kerala+filetype%3Abitmap&gsrnamespace=6&gsrlimit=40&prop=imageinfo&iiprop=url%7Cextmetadata%7Csize%7Cmime&iiextmetadatafilter=LicenseShortName%7CArtist%7CImageDescription&iiurlwidth=1600&format=json"
-  }
- ],
+ "queries": [],
  "downloads": [
-  {
-   "file": "bhavani_pano_2.jpg",
-   "url": "https://upload.wikimedia.org/wikipedia/commons/4/4f/Bhavani_River_%40_Attapady_-_panoramio_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
-  },
-  {
-   "file": "bhavani_np_portrait.jpg",
-   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e0/Bhavani_river.jpg/1920px-Bhavani_river.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
-  }
+  {"file": "attappadi_varakkallu.jpg", "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/98/Attappadi_varakkllu.jpg/1920px-Attappadi_varakkllu.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"},
+  {"file": "wg_hills_from_mannarkkad.jpg", "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ab/View_of_Western_Ghats-Attappadi-Silent_Valley_hills_from_Mannarkkad.jpg/1920px-View_of_Western_Ghats-Attappadi-Silent_Valley_hills_from_Mannarkkad.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"},
+  {"file": "attappadi_red_leaf_tree.jpg", "url": "https://upload.wikimedia.org/wikipedia/commons/d/d9/Red_Leaf_Tree.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"}
  ]
 }
