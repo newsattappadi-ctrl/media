@@ -1,25 +1,26 @@
 {
  "queries": [
   {
-   "out": "siruvani",
-   "url": "https://commons.wikimedia.org/w/api.php?action=query&generator=search&gsrsearch=Siruvani+filetype%3Abitmap&gsrnamespace=6&gsrlimit=40&prop=imageinfo&iiprop=url%7Cextmetadata%7Csize%7Cmime&iiextmetadatafilter=LicenseShortName%7CArtist%7CImageDescription&iiurlwidth=1600&format=json"
+   "out": "attappady_black",
+   "url": "https://commons.wikimedia.org/w/api.php?action=query&generator=search&gsrsearch=Attappady+filetype%3Abitmap&gsrnamespace=6&gsrlimit=40&prop=imageinfo&iiprop=url%7Cextmetadata%7Csize%7Cmime&iiextmetadatafilter=LicenseShortName%7CArtist%7CImageDescription&iiurlwidth=1600&format=json"
   },
   {
-   "out": "siruvani_dam",
-   "url": "https://commons.wikimedia.org/w/api.php?action=query&generator=search&gsrsearch=Siruvani+dam+filetype%3Abitmap&gsrnamespace=6&gsrlimit=40&prop=imageinfo&iiprop=url%7Cextmetadata%7Csize%7Cmime&iiextmetadatafilter=LicenseShortName%7CArtist%7CImageDescription&iiurlwidth=1600&format=json"
-  },
-  {
-   "out": "goat_attappadi",
-   "url": "https://commons.wikimedia.org/w/api.php?action=query&generator=search&gsrsearch=Attappadi+goat+filetype%3Abitmap&gsrnamespace=6&gsrlimit=40&prop=imageinfo&iiprop=url%7Cextmetadata%7Csize%7Cmime&iiextmetadatafilter=LicenseShortName%7CArtist%7CImageDescription&iiurlwidth=1600&format=json"
-  },
-  {
-   "out": "black_goat_kerala",
-   "url": "https://commons.wikimedia.org/w/api.php?action=query&generator=search&gsrsearch=black+goat+Kerala+filetype%3Abitmap&gsrnamespace=6&gsrlimit=40&prop=imageinfo&iiprop=url%7Cextmetadata%7Csize%7Cmime&iiextmetadatafilter=LicenseShortName%7CArtist%7CImageDescription&iiurlwidth=1600&format=json"
-  },
-  {
-   "out": "muthikulam",
-   "url": "https://commons.wikimedia.org/w/api.php?action=query&generator=search&gsrsearch=Muthikulam+filetype%3Abitmap&gsrnamespace=6&gsrlimit=40&prop=imageinfo&iiprop=url%7Cextmetadata%7Csize%7Cmime&iiextmetadatafilter=LicenseShortName%7CArtist%7CImageDescription&iiurlwidth=1600&format=json"
+   "out": "attapadi_goat",
+   "url": "https://commons.wikimedia.org/w/api.php?action=query&generator=search&gsrsearch=Attapadi+goat+filetype%3Abitmap&gsrnamespace=6&gsrlimit=40&prop=imageinfo&iiprop=url%7Cextmetadata%7Csize%7Cmime&iiextmetadatafilter=LicenseShortName%7CArtist%7CImageDescription&iiurlwidth=1600&format=json"
   }
  ],
- "downloads": []
+ "downloads": [
+  {
+   "file": "siruvani_dam_olakara.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a5/Siruvani_Dam_%283169486653%29.jpg/1920px-Siruvani_Dam_%283169486653%29.jpg"
+  },
+  {
+   "file": "siruvani_reservoir_west.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a3/Siruvani_Reservoir_%2824278025419%29.jpg/1920px-Siruvani_Reservoir_%2824278025419%29.jpg"
+  },
+  {
+   "file": "siruvani_sagar_001.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/f/f2/Siruvani_Sagar_Dam_001.jpg"
+  }
+ ]
 }
