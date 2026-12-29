@@ -1,5 +1,5 @@
-query ok siruvani
-query ok siruvani_dam
-query ok goat_attappadi
-query ok black_goat_kerala
-query ok muthikulam
+query ok attappady_black
+query ok attapadi_goat
+download ok siruvani_dam_olakara.jpg 1600x1200
+download ok siruvani_reservoir_west.jpg 1600x1066
+download ok siruvani_sagar_001.jpg 1600x1200
