@@ -1,0 +1,18 @@
+{
+ "date_label": "29 DEC 2026",
+ "slides": [
+  {
+   "type": "weather",
+   "title": "അഗളിയിൽ ഇന്നത്തെ കാലാവസ്ഥ",
+   "photo": "../assets/library/monsoon_clouds.jpg",
+   "credit": "Nagesh Jayaraman / Wikimedia Commons (CC BY 2.0)",
+   "weather": {
+    "high": 30,
+    "low": 21,
+    "rain": 30
+   },
+   "note": "ഡിസംബർ 29, ചൊവ്വ · പകൽ വെയിലും മേഘവും, രാത്രി ഭാഗികമായി മേഘാവൃതം · അവലംബം: The Weather Network · പ്രതീകാത്മക ചിത്രം",
+   "photo_pos": "center"
+  }
+ ]
+}
