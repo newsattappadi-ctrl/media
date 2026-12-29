@@ -1,3 +1,5 @@
-download ok attappadi_varakkallu.jpg 900x1600
-download ok wg_hills_from_mannarkkad.jpg 1600x900
-download ok attappadi_red_leaf_tree.jpg 1200x1600
+query ok siruvani
+query ok siruvani_dam
+query ok goat_attappadi
+query ok black_goat_kerala
+query ok muthikulam
