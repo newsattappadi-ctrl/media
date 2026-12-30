@@ -1,4 +1,3 @@
-query ok d30_cardamom
-query ok d30_cat_attappadi
-query ok d30_tribal_hamlet_kerala
-query ok d30_ragi_field
+download ok sp_cardamom_bowl.jpg 1600x1600
+download ok sp_cardamom_plant_shankar.jpg 1600x1200
+download ok malleswaran_mudi_88068.jpg 1600x1023
