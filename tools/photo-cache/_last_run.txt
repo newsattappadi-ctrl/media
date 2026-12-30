@@ -1,5 +1,4 @@
-query ok attappady_black
-query ok attapadi_goat
-download ok siruvani_dam_olakara.jpg 1600x1200
-download ok siruvani_reservoir_west.jpg 1600x1066
-download ok siruvani_sagar_001.jpg 1600x1200
+query ok d30_cardamom
+query ok d30_cat_attappadi
+query ok d30_tribal_hamlet_kerala
+query ok d30_ragi_field
