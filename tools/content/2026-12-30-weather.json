@@ -1,0 +1,18 @@
+{
+ "date_label": "30 DEC 2026",
+ "slides": [
+  {
+   "type": "weather",
+   "title": "അഗളിയിൽ ഇന്നത്തെ കാലാവസ്ഥ",
+   "photo": "../assets/library/f_siruvani_cloudy.jpg",
+   "credit": "Aishwarya Rao Tiruvoipati / Wikimedia Commons (CC BY-SA 4.0)",
+   "weather": {
+    "high": 29,
+    "low": 20,
+    "rain": 40
+   },
+   "note": "ഡിസംബർ 30, ബുധൻ · പകൽ വെയിലും മേഘവും, നേരിയ മഴയ്ക്ക് സാധ്യത · അവലംബം: The Weather Network · പ്രതീകാത്മക ചിത്രം",
+   "photo_pos": "center"
+  }
+ ]
+}
