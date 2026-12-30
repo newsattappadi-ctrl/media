@@ -1,21 +1,17 @@
 {
- "queries": [
+ "queries": [],
+ "downloads": [
   {
-   "out": "d30_cardamom",
-   "url": "https://commons.wikimedia.org/w/api.php?action=query&generator=search&gsrsearch=cardamom+pods+filetype%3Abitmap&gsrnamespace=6&gsrlimit=40&prop=imageinfo&iiprop=url%7Cextmetadata%7Csize%7Cmime&iiextmetadatafilter=LicenseShortName%7CArtist%7CImageDescription&iiurlwidth=1600&format=json"
+   "file": "sp_cardamom_bowl.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/4/49/Cardamom.JPG"
   },
   {
-   "out": "d30_cat_attappadi",
-   "url": "https://commons.wikimedia.org/w/api.php?action=query&generator=categorymembers&gcmtitle=Category%3AAttappadi&gcmtype=file&gcmlimit=50&prop=imageinfo&iiprop=url%7Cextmetadata%7Csize%7Cmime&iiextmetadatafilter=LicenseShortName%7CArtist%7CImageDescription&iiurlwidth=1600&format=json"
+   "file": "sp_cardamom_plant_shankar.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/c/cf/It_wasn%27t_pepper_season%2C_but_we_managed_to_photograph_Cardamom_%2827944966144%29.jpg"
   },
   {
-   "out": "d30_tribal_hamlet_kerala",
-   "url": "https://commons.wikimedia.org/w/api.php?action=query&generator=search&gsrsearch=tribal+settlement+Kerala+hut+filetype%3Abitmap&gsrnamespace=6&gsrlimit=40&prop=imageinfo&iiprop=url%7Cextmetadata%7Csize%7Cmime&iiextmetadatafilter=LicenseShortName%7CArtist%7CImageDescription&iiurlwidth=1600&format=json"
-  },
-  {
-   "out": "d30_ragi_field",
-   "url": "https://commons.wikimedia.org/w/api.php?action=query&generator=search&gsrsearch=ragi+finger+millet+field+filetype%3Abitmap&gsrnamespace=6&gsrlimit=40&prop=imageinfo&iiprop=url%7Cextmetadata%7Csize%7Cmime&iiextmetadatafilter=LicenseShortName%7CArtist%7CImageDescription&iiurlwidth=1600&format=json"
+   "file": "malleswaran_mudi_88068.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/Malleswaran_mudi_%2888068%29.jpg/1920px-Malleswaran_mudi_%2888068%29.jpg"
   }
- ],
- "downloads": []
+ ]
 }
