@@ -1,0 +1,14 @@
+{
+ "date_label": "31 DEC 2026",
+ "slides": [
+  {
+   "type": "weather",
+   "title": "അഗളിയിൽ ഇന്നത്തെ കാലാവസ്ഥ",
+   "photo": "../assets/library/attappadi_red_leaf_tree.jpg",
+   "credit": "Lukose wilson / Wikimedia Commons (CC BY-SA 4.0)",
+   "weather": {"high": 30, "low": 20, "rain": 40},
+   "note": "ഡിസംബർ 31, വ്യാഴം · പകൽ വെയിലും മേഘവും, നേരിയ മഴയ്ക്ക് സാധ്യത · അവലംബം: The Weather Network · ഫയൽ ചിത്രം: അട്ടപ്പാടി റിസർവ് വനം",
+   "photo_pos": "center 30%"
+  }
+ ]
+}
