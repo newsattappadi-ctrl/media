@@ -1,5 +1,4 @@
-query ok anaikatti
-query ok anaikatty
-download ok c_ragi_scene.jpg 1600x900
-download ok c_ragi_sitheri.jpg 1600x1200
-download ok c_ragi_village_view.jpg 1600x1200
+query ok birds_coimbatore
+query ok birds_attappadi
+download ok t_anaikatty_ficus_01.jpg 1600x1200
+download ok t_anaikatty_ficus_03.jpg 1600x1200
