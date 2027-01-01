@@ -1,0 +1,18 @@
+{
+ "date_label": "1 JAN 2027",
+ "slides": [
+  {
+   "type": "weather",
+   "title": "അഗളിയിൽ ഇന്നത്തെ കാലാവസ്ഥ",
+   "photo": "../assets/library/siruvani_sagar_001.jpg",
+   "credit": "PP Yoonus / Wikimedia Commons (CC BY-SA 3.0)",
+   "weather": {
+    "high": 29,
+    "low": 19,
+    "rain": 30
+   },
+   "note": "ജനുവരി 1, വെള്ളി · പകൽ വെയിലും മേഘവും, നേരിയ മഴയ്ക്ക് സാധ്യത · അവലംബം: The Weather Network · ഫയൽ ചിത്രം: ശിരുവാണി",
+   "photo_pos": "center 40%"
+  }
+ ]
+}

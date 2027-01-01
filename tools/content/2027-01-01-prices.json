@@ -1,0 +1,45 @@
+{
+ "date_label": "1 JAN 2027",
+ "slides": [
+  {
+   "type": "prices",
+   "title": "ഏലം ലേലത്തിൽ 88,030 കിലോ വിറ്റു, ശരാശരി ₹2,843",
+   "photo": "../assets/library/sp_coffee_berries_yercaud.jpg",
+   "credit": "Matthew T Rader / Wikimedia Commons (CC BY-SA 4.0)",
+   "photo_pos": "center",
+   "prices": [
+    {
+     "name": "ഏലയ്ക്ക ശരാശരി",
+     "note": "ലേലം · CPMCS · ഡിസം. 31",
+     "value": "₹2,843"
+    },
+    {
+     "name": "ഏലയ്ക്ക കൂടിയ വില",
+     "note": "ലേലം · CPMCS · ഡിസം. 31",
+     "value": "₹3,474"
+    },
+    {
+     "name": "കുരുമുളക് (അൺഗാർബിൾഡ്)",
+     "note": "കൊച്ചി · ഡിസം. 31",
+     "value": "₹740"
+    },
+    {
+     "name": "കാപ്പി (അറബിക്ക)",
+     "note": "കട്ടപ്പന · ഡിസം. 31",
+     "value": "₹230"
+    },
+    {
+     "name": "കാപ്പി (റോബസ്റ്റ)",
+     "note": "കട്ടപ്പന · ഡിസം. 31",
+     "value": "₹180"
+    },
+    {
+     "name": "ജാതിക്ക",
+     "note": "കട്ടപ്പന · ഡിസം. 31",
+     "value": "₹350"
+    }
+   ],
+   "note": "വില കിലോയ്ക്ക് · അവലംബം: സ്പൈസസ് ബോർഡ് ലേലം, honesty.news · പ്രതീകാത്മക ചിത്രം"
+  }
+ ]
+}
