@@ -1,22 +1,29 @@
 {
  "queries": [
   {
-   "out": "birds_coimbatore",
-   "url": "https://commons.wikimedia.org/w/api.php?action=query&generator=search&gsrsearch=bird+Coimbatore+filetype%3Abitmap&gsrnamespace=6&gsrlimit=40&prop=imageinfo&iiprop=url%7Cextmetadata%7Csize%7Cmime&iiextmetadatafilter=LicenseShortName%7CArtist%7CImageDescription&iiurlwidth=1600&format=json"
+   "out": "j1_orange_sweet_potato",
+   "url": "https://commons.wikimedia.org/w/api.php?action=query&generator=search&gsrsearch=orange+sweet+potato+filetype%3Abitmap&gsrnamespace=6&gsrlimit=40&prop=imageinfo&iiprop=url%7Cextmetadata%7Csize%7Cmime&iiextmetadatafilter=LicenseShortName%7CArtist%7CImageDescription&iiurlwidth=1600&format=json"
   },
   {
-   "out": "birds_attappadi",
-   "url": "https://commons.wikimedia.org/w/api.php?action=query&generator=search&gsrsearch=bird+Attappadi+filetype%3Abitmap&gsrnamespace=6&gsrlimit=40&prop=imageinfo&iiprop=url%7Cextmetadata%7Csize%7Cmime&iiextmetadatafilter=LicenseShortName%7CArtist%7CImageDescription&iiurlwidth=1600&format=json"
+   "out": "j1_purple_sweet_potato",
+   "url": "https://commons.wikimedia.org/w/api.php?action=query&generator=search&gsrsearch=purple+sweet+potato+filetype%3Abitmap&gsrnamespace=6&gsrlimit=40&prop=imageinfo&iiprop=url%7Cextmetadata%7Csize%7Cmime&iiextmetadatafilter=LicenseShortName%7CArtist%7CImageDescription&iiurlwidth=1600&format=json"
+  },
+  {
+   "out": "j1_sweet_potato_kerala",
+   "url": "https://commons.wikimedia.org/w/api.php?action=query&generator=search&gsrsearch=sweet+potato+Kerala+filetype%3Abitmap&gsrnamespace=6&gsrlimit=40&prop=imageinfo&iiprop=url%7Cextmetadata%7Csize%7Cmime&iiextmetadatafilter=LicenseShortName%7CArtist%7CImageDescription&iiurlwidth=1600&format=json"
+  },
+  {
+   "out": "j1_nelliyampathy",
+   "url": "https://commons.wikimedia.org/w/api.php?action=query&generator=search&gsrsearch=Nelliyampathy+filetype%3Abitmap&gsrnamespace=6&gsrlimit=40&prop=imageinfo&iiprop=url%7Cextmetadata%7Csize%7Cmime&iiextmetadatafilter=LicenseShortName%7CArtist%7CImageDescription&iiurlwidth=1600&format=json"
+  },
+  {
+   "out": "j1_western_ghats_kerala",
+   "url": "https://commons.wikimedia.org/w/api.php?action=query&generator=search&gsrsearch=Western+Ghats+Kerala+landscape+filetype%3Abitmap&gsrnamespace=6&gsrlimit=40&prop=imageinfo&iiprop=url%7Cextmetadata%7Csize%7Cmime&iiextmetadatafilter=LicenseShortName%7CArtist%7CImageDescription&iiurlwidth=1600&format=json"
+  },
+  {
+   "out": "j1_palakkad_landscape",
+   "url": "https://commons.wikimedia.org/w/api.php?action=query&generator=search&gsrsearch=Palakkad+landscape+filetype%3Abitmap&gsrnamespace=6&gsrlimit=40&prop=imageinfo&iiprop=url%7Cextmetadata%7Csize%7Cmime&iiextmetadatafilter=LicenseShortName%7CArtist%7CImageDescription&iiurlwidth=1600&format=json"
   }
  ],
- "downloads": [
-  {
-   "file": "t_anaikatty_ficus_01.jpg",
-   "url": "https://upload.wikimedia.org/wikipedia/commons/3/32/1-IMG_0243_01.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
-  },
-  {
-   "file": "t_anaikatty_ficus_03.jpg",
-   "url": "https://upload.wikimedia.org/wikipedia/commons/2/26/1-IMG_0243_03.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
-  }
- ]
+ "downloads": []
 }
