@@ -1,4 +1,6 @@
-query ok birds_coimbatore
-query ok birds_attappadi
-download ok t_anaikatty_ficus_01.jpg 1600x1200
-download ok t_anaikatty_ficus_03.jpg 1600x1200
+query ok j1_orange_sweet_potato
+query ok j1_purple_sweet_potato
+query ok j1_sweet_potato_kerala
+query ok j1_nelliyampathy
+query ok j1_western_ghats_kerala
+query ok j1_palakkad_landscape
