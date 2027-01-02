@@ -1,6 +1,3 @@
-query ok cat_thavil
-query ok cat_parai
-query ok cat_claypots_in
-query ok cat_earthenware_kerala
-query ok cat_eleusine
-query ok cat_wx_palakkad
+download ok inst_parai_cc0.jpg 1600x900
+download ok food_ragi_puttu.jpg 1600x1205
+download ok inst_thavil_otrajesh.jpg 1600x1067
