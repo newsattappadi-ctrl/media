@@ -1,8 +1,6 @@
-query ok wx_sunny3
-download ok caralluma_np_sp.jpg 1600x1200
-download ok caralluma_np_3.jpg 1600x1200
-download ok caralluma_np_1.jpg 1600x1200
-download ok caralluma_adscendens_in.jpg 1494x1154
-download ok sp_nutmeg_jathi.jpg 1600x900
-download ok sp_mace_jathipathri.jpg 1600x900
-download ok sp_nutmeg_kottappuram.jpg 1600x1200
+query ok cat_thavil
+query ok cat_parai
+query ok cat_claypots_in
+query ok cat_earthenware_kerala
+query ok cat_eleusine
+query ok cat_wx_palakkad
