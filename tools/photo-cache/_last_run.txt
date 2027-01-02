@@ -1,12 +1,6 @@
-download ok sp_sweetpotato_beauregard.jpg 1600x1200
-download ok sp_sweetpotato_orange_gh.jpg 1600x1067
-download ok sp_kumara_nz.jpg 1600x1200
-download ok sp_sweetpotato_purple.jpg 1600x1600
-download ok sp_sweetpotato_purple2.jpg 1600x1313
-download ok w_kaikatty_viewpoint.jpg 1600x900
-download ok w_nelliyampathy_hills_a.jpg 1600x1200
-download ok w_nelliyampathy_hills_b.jpg 1600x1200
-download ok w_nelliyampathy_hills_c.jpg 1600x1200
-download ok w_nelliyampathy_view.jpg 1600x638
-download ok w_nelliyampathy_mattumala.jpg 1600x1070
-download ok w_seetharkund.jpg 1600x900
+query ok caralluma
+query ok wx_sunny
+query ok wx_palakkad
+query ok sp_cardamom
+query ok sp_nutmeg
+query ok sp_pepper
