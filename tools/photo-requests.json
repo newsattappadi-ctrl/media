@@ -1,29 +1,38 @@
 {
  "queries": [
   {
-   "out": "cat_caralluma",
-   "url": "https://commons.wikimedia.org/w/api.php?prop=imageinfo&iiprop=url%7Cextmetadata%7Csize%7Cmime&iiextmetadatafilter=LicenseShortName%7CArtist%7CImageDescription&iiurlwidth=1600&format=json&action=query&generator=categorymembers&gcmtitle=Category%3ACaralluma&gcmtype=file&gcmlimit=50"
-  },
-  {
-   "out": "cat_caralluma_adsc",
-   "url": "https://commons.wikimedia.org/w/api.php?prop=imageinfo&iiprop=url%7Cextmetadata%7Csize%7Cmime&iiextmetadatafilter=LicenseShortName%7CArtist%7CImageDescription&iiurlwidth=1600&format=json&action=query&generator=categorymembers&gcmtitle=Category%3ACaralluma+adscendens&gcmtype=file&gcmlimit=50"
-  },
-  {
-   "out": "wx_sunny2",
-   "url": "https://commons.wikimedia.org/w/api.php?prop=imageinfo&iiprop=url%7Cextmetadata%7Csize%7Cmime&iiextmetadatafilter=LicenseShortName%7CArtist%7CImageDescription&iiurlwidth=1600&format=json&action=query&generator=search&gsrsearch=Western+Ghats+sunny+hills+filetype%3Abitmap&gsrnamespace=6&gsrlimit=40"
-  },
-  {
-   "out": "clay_pots",
-   "url": "https://commons.wikimedia.org/w/api.php?prop=imageinfo&iiprop=url%7Cextmetadata%7Csize%7Cmime&iiextmetadatafilter=LicenseShortName%7CArtist%7CImageDescription&iiurlwidth=1600&format=json&action=query&generator=search&gsrsearch=clay+cooking+pots+India+filetype%3Abitmap&gsrnamespace=6&gsrlimit=40"
-  },
-  {
-   "out": "cat_nutmeg",
-   "url": "https://commons.wikimedia.org/w/api.php?prop=imageinfo&iiprop=url%7Cextmetadata%7Csize%7Cmime&iiextmetadatafilter=LicenseShortName%7CArtist%7CImageDescription&iiurlwidth=1600&format=json&action=query&generator=categorymembers&gcmtitle=Category%3AMyristica+fragrans&gcmtype=file&gcmlimit=50"
-  },
-  {
-   "out": "sp_pepper2",
-   "url": "https://commons.wikimedia.org/w/api.php?prop=imageinfo&iiprop=url%7Cextmetadata%7Csize%7Cmime&iiextmetadatafilter=LicenseShortName%7CArtist%7CImageDescription&iiurlwidth=1600&format=json&action=query&generator=search&gsrsearch=black+pepper+corns+filetype%3Abitmap&gsrnamespace=6&gsrlimit=40"
+   "out": "wx_sunny3",
+   "url": "https://commons.wikimedia.org/w/api.php?prop=imageinfo&iiprop=url%7Cextmetadata%7Csize%7Cmime&iiextmetadatafilter=LicenseShortName%7CArtist%7CImageDescription&iiurlwidth=1600&format=json&action=query&generator=search&gsrsearch=Western+Ghats+hills+sunny+filetype%3Abitmap&gsrnamespace=6&gsrlimit=40"
   }
  ],
- "downloads": []
+ "downloads": [
+  {
+   "file": "caralluma_np_sp.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fa/Caralluma_sp.jpg/1920px-Caralluma_sp.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  {
+   "file": "caralluma_np_3.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f5/Caralluma%2CNativeplants_Botanical_Garden_3.jpg/1920px-Caralluma%2CNativeplants_Botanical_Garden_3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  {
+   "file": "caralluma_np_1.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/82/Caralluma%2CNativeplants_Botanical_Garden.jpg/1920px-Caralluma%2CNativeplants_Botanical_Garden.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  {
+   "file": "caralluma_adscendens_in.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/e/e8/Caralluma_adscendens_162394694.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+  },
+  {
+   "file": "sp_nutmeg_jathi.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b5/Jathi_21052011184.JPG/1920px-Jathi_21052011184.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  {
+   "file": "sp_mace_jathipathri.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ab/Mace_of_nutmeg_jathipathri_and_seed.jpg/1920px-Mace_of_nutmeg_jathipathri_and_seed.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  {
+   "file": "sp_nutmeg_kottappuram.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cc/Myristica_fragrans_-_Nutmeg_-_WikiSangamotsavam_2018%2C_Kottappuram%2C_Kodungalloor_%281%29.jpg/1920px-Myristica_fragrans_-_Nutmeg_-_WikiSangamotsavam_2018%2C_Kottappuram%2C_Kodungalloor_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  }
+ ]
 }
