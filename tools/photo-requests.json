@@ -1,28 +1,28 @@
 {
  "queries": [
   {
-   "out": "caralluma",
-   "url": "https://commons.wikimedia.org/w/api.php?action=query&generator=search&gsrsearch=Caralluma+filetype%3Abitmap&gsrnamespace=6&gsrlimit=40&prop=imageinfo&iiprop=url%7Cextmetadata%7Csize%7Cmime&iiextmetadatafilter=LicenseShortName%7CArtist%7CImageDescription&iiurlwidth=1600&format=json"
+   "out": "cat_caralluma",
+   "url": "https://commons.wikimedia.org/w/api.php?prop=imageinfo&iiprop=url%7Cextmetadata%7Csize%7Cmime&iiextmetadatafilter=LicenseShortName%7CArtist%7CImageDescription&iiurlwidth=1600&format=json&action=query&generator=categorymembers&gcmtitle=Category%3ACaralluma&gcmtype=file&gcmlimit=50"
   },
   {
-   "out": "wx_sunny",
-   "url": "https://commons.wikimedia.org/w/api.php?action=query&generator=search&gsrsearch=Western+Ghats+hills+sunny+blue+sky+Kerala+filetype%3Abitmap&gsrnamespace=6&gsrlimit=40&prop=imageinfo&iiprop=url%7Cextmetadata%7Csize%7Cmime&iiextmetadatafilter=LicenseShortName%7CArtist%7CImageDescription&iiurlwidth=1600&format=json"
+   "out": "cat_caralluma_adsc",
+   "url": "https://commons.wikimedia.org/w/api.php?prop=imageinfo&iiprop=url%7Cextmetadata%7Csize%7Cmime&iiextmetadatafilter=LicenseShortName%7CArtist%7CImageDescription&iiurlwidth=1600&format=json&action=query&generator=categorymembers&gcmtitle=Category%3ACaralluma+adscendens&gcmtype=file&gcmlimit=50"
   },
   {
-   "out": "wx_palakkad",
-   "url": "https://commons.wikimedia.org/w/api.php?action=query&generator=search&gsrsearch=Palakkad+landscape+filetype%3Abitmap&gsrnamespace=6&gsrlimit=40&prop=imageinfo&iiprop=url%7Cextmetadata%7Csize%7Cmime&iiextmetadatafilter=LicenseShortName%7CArtist%7CImageDescription&iiurlwidth=1600&format=json"
+   "out": "wx_sunny2",
+   "url": "https://commons.wikimedia.org/w/api.php?prop=imageinfo&iiprop=url%7Cextmetadata%7Csize%7Cmime&iiextmetadatafilter=LicenseShortName%7CArtist%7CImageDescription&iiurlwidth=1600&format=json&action=query&generator=search&gsrsearch=Western+Ghats+sunny+hills+filetype%3Abitmap&gsrnamespace=6&gsrlimit=40"
   },
   {
-   "out": "sp_cardamom",
-   "url": "https://commons.wikimedia.org/w/api.php?action=query&generator=search&gsrsearch=cardamom+pods+filetype%3Abitmap&gsrnamespace=6&gsrlimit=40&prop=imageinfo&iiprop=url%7Cextmetadata%7Csize%7Cmime&iiextmetadatafilter=LicenseShortName%7CArtist%7CImageDescription&iiurlwidth=1600&format=json"
+   "out": "clay_pots",
+   "url": "https://commons.wikimedia.org/w/api.php?prop=imageinfo&iiprop=url%7Cextmetadata%7Csize%7Cmime&iiextmetadatafilter=LicenseShortName%7CArtist%7CImageDescription&iiurlwidth=1600&format=json&action=query&generator=search&gsrsearch=clay+cooking+pots+India+filetype%3Abitmap&gsrnamespace=6&gsrlimit=40"
   },
   {
-   "out": "sp_nutmeg",
-   "url": "https://commons.wikimedia.org/w/api.php?action=query&generator=search&gsrsearch=nutmeg+mace+filetype%3Abitmap&gsrnamespace=6&gsrlimit=40&prop=imageinfo&iiprop=url%7Cextmetadata%7Csize%7Cmime&iiextmetadatafilter=LicenseShortName%7CArtist%7CImageDescription&iiurlwidth=1600&format=json"
+   "out": "cat_nutmeg",
+   "url": "https://commons.wikimedia.org/w/api.php?prop=imageinfo&iiprop=url%7Cextmetadata%7Csize%7Cmime&iiextmetadatafilter=LicenseShortName%7CArtist%7CImageDescription&iiurlwidth=1600&format=json&action=query&generator=categorymembers&gcmtitle=Category%3AMyristica+fragrans&gcmtype=file&gcmlimit=50"
   },
   {
-   "out": "sp_pepper",
-   "url": "https://commons.wikimedia.org/w/api.php?action=query&generator=search&gsrsearch=black+pepper+dried+filetype%3Abitmap&gsrnamespace=6&gsrlimit=40&prop=imageinfo&iiprop=url%7Cextmetadata%7Csize%7Cmime&iiextmetadatafilter=LicenseShortName%7CArtist%7CImageDescription&iiurlwidth=1600&format=json"
+   "out": "sp_pepper2",
+   "url": "https://commons.wikimedia.org/w/api.php?prop=imageinfo&iiprop=url%7Cextmetadata%7Csize%7Cmime&iiextmetadatafilter=LicenseShortName%7CArtist%7CImageDescription&iiurlwidth=1600&format=json&action=query&generator=search&gsrsearch=black+pepper+corns+filetype%3Abitmap&gsrnamespace=6&gsrlimit=40"
   }
  ],
  "downloads": []
