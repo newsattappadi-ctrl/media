@@ -1,53 +1,29 @@
 {
- "queries": [],
- "downloads": [
+ "queries": [
   {
-   "file": "sp_sweetpotato_beauregard.jpg",
-   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/20230227_161110_Ipomoea_batatas_%27Beauregard%27.jpg/1920px-20230227_161110_Ipomoea_batatas_%27Beauregard%27.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+   "out": "caralluma",
+   "url": "https://commons.wikimedia.org/w/api.php?action=query&generator=search&gsrsearch=Caralluma+filetype%3Abitmap&gsrnamespace=6&gsrlimit=40&prop=imageinfo&iiprop=url%7Cextmetadata%7Csize%7Cmime&iiextmetadatafilter=LicenseShortName%7CArtist%7CImageDescription&iiurlwidth=1600&format=json"
   },
   {
-   "file": "sp_sweetpotato_orange_gh.jpg",
-   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/50/Gushiegu_Potato-Festival_2016-11-15_P02_B002.jpg/1920px-Gushiegu_Potato-Festival_2016-11-15_P02_B002.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+   "out": "wx_sunny",
+   "url": "https://commons.wikimedia.org/w/api.php?action=query&generator=search&gsrsearch=Western+Ghats+hills+sunny+blue+sky+Kerala+filetype%3Abitmap&gsrnamespace=6&gsrlimit=40&prop=imageinfo&iiprop=url%7Cextmetadata%7Csize%7Cmime&iiextmetadatafilter=LicenseShortName%7CArtist%7CImageDescription&iiurlwidth=1600&format=json"
   },
   {
-   "file": "sp_kumara_nz.jpg",
-   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/Kumara_for_sale_in_New_Zealand_%282021%29.jpg/1920px-Kumara_for_sale_in_New_Zealand_%282021%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+   "out": "wx_palakkad",
+   "url": "https://commons.wikimedia.org/w/api.php?action=query&generator=search&gsrsearch=Palakkad+landscape+filetype%3Abitmap&gsrnamespace=6&gsrlimit=40&prop=imageinfo&iiprop=url%7Cextmetadata%7Csize%7Cmime&iiextmetadatafilter=LicenseShortName%7CArtist%7CImageDescription&iiurlwidth=1600&format=json"
   },
   {
-   "file": "sp_sweetpotato_purple.jpg",
-   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/06/Purple_sweet_potatoes.jpg/1920px-Purple_sweet_potatoes.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+   "out": "sp_cardamom",
+   "url": "https://commons.wikimedia.org/w/api.php?action=query&generator=search&gsrsearch=cardamom+pods+filetype%3Abitmap&gsrnamespace=6&gsrlimit=40&prop=imageinfo&iiprop=url%7Cextmetadata%7Csize%7Cmime&iiextmetadatafilter=LicenseShortName%7CArtist%7CImageDescription&iiurlwidth=1600&format=json"
   },
   {
-   "file": "sp_sweetpotato_purple2.jpg",
-   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7c/Very_purple_Sweet_potatoes.jpg/1920px-Very_purple_Sweet_potatoes.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+   "out": "sp_nutmeg",
+   "url": "https://commons.wikimedia.org/w/api.php?action=query&generator=search&gsrsearch=nutmeg+mace+filetype%3Abitmap&gsrnamespace=6&gsrlimit=40&prop=imageinfo&iiprop=url%7Cextmetadata%7Csize%7Cmime&iiextmetadatafilter=LicenseShortName%7CArtist%7CImageDescription&iiurlwidth=1600&format=json"
   },
   {
-   "file": "w_kaikatty_viewpoint.jpg",
-   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/Kaikatty_Viewpoint_%282026%29.jpg/1920px-Kaikatty_Viewpoint_%282026%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
-  },
-  {
-   "file": "w_nelliyampathy_hills_a.jpg",
-   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cd/Nelliyampathy_HillsDSCN3848.jpg/1920px-Nelliyampathy_HillsDSCN3848.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
-  },
-  {
-   "file": "w_nelliyampathy_hills_b.jpg",
-   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/45/Nelliyampathy_Hills_DSCN3694.jpg/1920px-Nelliyampathy_Hills_DSCN3694.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
-  },
-  {
-   "file": "w_nelliyampathy_hills_c.jpg",
-   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/64/Nelliyampathy_Hills_DSCN3764.jpg/1920px-Nelliyampathy_Hills_DSCN3764.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
-  },
-  {
-   "file": "w_nelliyampathy_view.jpg",
-   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3f/Nelliyampathy_View.jpg/1920px-Nelliyampathy_View.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
-  },
-  {
-   "file": "w_nelliyampathy_mattumala.jpg",
-   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f3/Nelliyampathy_forests%2CMattumala_area.jpg/1920px-Nelliyampathy_forests%2CMattumala_area.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
-  },
-  {
-   "file": "w_seetharkund.jpg",
-   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e0/Seetharkund_Viewpoint%2C_Nelliyampathy_-_1.jpg/1920px-Seetharkund_Viewpoint%2C_Nelliyampathy_-_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+   "out": "sp_pepper",
+   "url": "https://commons.wikimedia.org/w/api.php?action=query&generator=search&gsrsearch=black+pepper+dried+filetype%3Abitmap&gsrnamespace=6&gsrlimit=40&prop=imageinfo&iiprop=url%7Cextmetadata%7Csize%7Cmime&iiextmetadatafilter=LicenseShortName%7CArtist%7CImageDescription&iiurlwidth=1600&format=json"
   }
- ]
+ ],
+ "downloads": []
 }
