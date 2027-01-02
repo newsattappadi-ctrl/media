@@ -1,6 +1,6 @@
-query ok caralluma
-query ok wx_sunny
-query ok wx_palakkad
-query ok sp_cardamom
-query ok sp_nutmeg
-query ok sp_pepper
+query ok cat_caralluma
+query ok cat_caralluma_adsc
+query ok wx_sunny2
+query ok clay_pots
+query ok cat_nutmeg
+query ok sp_pepper2
