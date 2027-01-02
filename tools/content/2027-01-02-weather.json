@@ -1,0 +1,18 @@
+{
+ "date_label": "2 JAN 2027",
+ "slides": [
+  {
+   "type": "weather",
+   "title": "അഗളിയിൽ ഇന്ന് തെളിഞ്ഞ വെയിൽ, മഴയില്ല",
+   "photo": "../assets/library/w_kaikatty_viewpoint.jpg",
+   "credit": "WikiSantaClaus / Wikimedia Commons (CC BY 4.0)",
+   "weather": {
+    "high": 29,
+    "low": 18,
+    "rain": 0
+   },
+   "note": "ജനുവരി 2, ശനി · പകൽ വെയിൽ, രാത്രി തെളിഞ്ഞ ആകാശം, രാവിലെ തണുപ്പ് · അവലംബം: The Weather Network · പ്രതീകാത്മക ചിത്രം",
+   "photo_pos": "center"
+  }
+ ]
+}
