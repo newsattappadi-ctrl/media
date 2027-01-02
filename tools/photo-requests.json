@@ -1,29 +1,17 @@
 {
- "queries": [
+ "queries": [],
+ "downloads": [
   {
-   "out": "cat_thavil",
-   "url": "https://commons.wikimedia.org/w/api.php?prop=imageinfo&iiprop=url%7Cextmetadata%7Csize%7Cmime&iiextmetadatafilter=LicenseShortName%7CArtist%7CImageDescription&iiurlwidth=1600&format=json&action=query&generator=categorymembers&gcmtitle=Category%3AThavil&gcmtype=file&gcmlimit=50"
+   "file": "inst_parai_cc0.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/c/c9/Parai_-_music_instrument_of_south_india.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
   },
   {
-   "out": "cat_parai",
-   "url": "https://commons.wikimedia.org/w/api.php?prop=imageinfo&iiprop=url%7Cextmetadata%7Csize%7Cmime&iiextmetadatafilter=LicenseShortName%7CArtist%7CImageDescription&iiurlwidth=1600&format=json&action=query&generator=categorymembers&gcmtitle=Category%3AParai&gcmtype=file&gcmlimit=50"
+   "file": "food_ragi_puttu.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/80/Finger_millet_putt_uplads_by_Vijayanrajapuram_01.jpg/1920px-Finger_millet_putt_uplads_by_Vijayanrajapuram_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
   },
   {
-   "out": "cat_claypots_in",
-   "url": "https://commons.wikimedia.org/w/api.php?prop=imageinfo&iiprop=url%7Cextmetadata%7Csize%7Cmime&iiextmetadatafilter=LicenseShortName%7CArtist%7CImageDescription&iiurlwidth=1600&format=json&action=query&generator=categorymembers&gcmtitle=Category%3AClay+pots+in+India&gcmtype=file&gcmlimit=50"
-  },
-  {
-   "out": "cat_earthenware_kerala",
-   "url": "https://commons.wikimedia.org/w/api.php?prop=imageinfo&iiprop=url%7Cextmetadata%7Csize%7Cmime&iiextmetadatafilter=LicenseShortName%7CArtist%7CImageDescription&iiurlwidth=1600&format=json&action=query&generator=categorymembers&gcmtitle=Category%3APottery+in+Kerala&gcmtype=file&gcmlimit=50"
-  },
-  {
-   "out": "cat_eleusine",
-   "url": "https://commons.wikimedia.org/w/api.php?prop=imageinfo&iiprop=url%7Cextmetadata%7Csize%7Cmime&iiextmetadatafilter=LicenseShortName%7CArtist%7CImageDescription&iiurlwidth=1600&format=json&action=query&generator=categorymembers&gcmtitle=Category%3AEleusine+coracana&gcmtype=file&gcmlimit=50"
-  },
-  {
-   "out": "cat_wx_palakkad",
-   "url": "https://commons.wikimedia.org/w/api.php?prop=imageinfo&iiprop=url%7Cextmetadata%7Csize%7Cmime&iiextmetadatafilter=LicenseShortName%7CArtist%7CImageDescription&iiurlwidth=1600&format=json&action=query&generator=categorymembers&gcmtitle=Category%3ALandscapes+of+Palakkad+district&gcmtype=file&gcmlimit=50"
+   "file": "inst_thavil_otrajesh.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/91/Tavil%2C_%E0%AE%A4%E0%AE%B5%E0%AE%BF%E0%AE%B2%E0%AF%8D%2C_%E0%B4%A4%E0%B4%B5%E0%B4%BF%E0%B5%BD.jpg/1920px-Tavil%2C_%E0%AE%A4%E0%AE%B5%E0%AE%BF%E0%AE%B2%E0%AF%8D%2C_%E0%B4%A4%E0%B4%B5%E0%B4%BF%E0%B5%BD.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
   }
- ],
- "downloads": []
+ ]
 }
